@@ -1,10 +1,10 @@
 # Skill Index
 
-This file lists the **159 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **192 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
 
 ---
 
-**159 skills** across five source collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
+**192 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
 
 ## Anthropic (18)
 
@@ -179,3 +179,63 @@ This file lists the **159 skill folders copied directly into `skills/`**. It is 
 - [`wycheproof`](skills/wycheproof/SKILL.md)
 - [`yara-rule-authoring`](skills/yara-rule-authoring/SKILL.md)
 - [`zeroize-audit`](skills/zeroize-audit/SKILL.md)
+
+## Additional imports — Google Gemini API (6)
+
+- [`gemini-api-dev`](skills/gemini-api-dev/SKILL.md)
+- [`gemini-api-cli`](skills/gemini-api-cli/SKILL.md)
+- [`gemini-embeddings-rag`](skills/gemini-embeddings-rag/SKILL.md)
+- [`gemini-live-api-dev`](skills/gemini-live-api-dev/SKILL.md)
+- [`gemini-omni-flash-api`](skills/gemini-omni-flash-api/SKILL.md)
+- [`genie-4-live-world`](skills/genie-4-live-world/SKILL.md)
+
+## Google Gemini DemoLab (4)
+
+- [`gemini-deep-research`](skills/gemini-deep-research/SKILL.md)
+- [`gemini-frontend-design`](skills/gemini-frontend-design/SKILL.md)
+- [`nano-banana-parallax`](skills/nano-banana-parallax/SKILL.md)
+- [`research-visuals`](skills/research-visuals/SKILL.md)
+
+## Google Jules (1)
+
+- [`jules-automate-github-issues`](skills/jules-automate-github-issues/SKILL.md)
+
+## Anthropic Official Plugins (6)
+
+- [`anthropic-skill-development`](skills/anthropic-skill-development/SKILL.md)
+- [`anthropic-skill-creator`](skills/anthropic-skill-creator/SKILL.md)
+- [`anthropic-plugin-structure`](skills/anthropic-plugin-structure/SKILL.md)
+- [`anthropic-attack-surface-analysis`](skills/anthropic-attack-surface-analysis/SKILL.md)
+- [`anthropic-command-development`](skills/anthropic-command-development/SKILL.md)
+- [`anthropic-automation-recommender`](skills/anthropic-automation-recommender/SKILL.md)
+
+## GitHub Awesome Copilot (6)
+
+- [`github-agent-architecture`](skills/github-agent-architecture/SKILL.md)
+- [`github-agent-supply-chain`](skills/github-agent-supply-chain/SKILL.md)
+- [`github-quality-playbook`](skills/github-quality-playbook/SKILL.md)
+- [`github-secret-scanning`](skills/github-secret-scanning/SKILL.md)
+- [`github-skill-distribution-audit`](skills/github-skill-distribution-audit/SKILL.md)
+- [`github-dependabot`](skills/github-dependabot/SKILL.md)
+
+## Microsoft Waza (2)
+
+- [`microsoft-waza`](skills/microsoft-waza/SKILL.md)
+- [`microsoft-waza-talk`](skills/microsoft-waza-talk/SKILL.md)
+
+## Microsoft TypeScript (5)
+
+- [`typescript-project-setup`](skills/typescript-project-setup/SKILL.md)
+- [`typescript-publish-types`](skills/typescript-publish-types/SKILL.md)
+- [`typescript-build-references`](skills/typescript-build-references/SKILL.md)
+- [`typescript-strict`](skills/typescript-strict/SKILL.md)
+- [`typescript-update`](skills/typescript-update/SKILL.md)
+
+## Microsoft PostgreSQL (2)
+
+- [`postgresql-best-practices`](skills/postgresql-best-practices/SKILL.md)
+- [`postgres-migrate-oracle-app`](skills/postgres-migrate-oracle-app/SKILL.md)
+
+## Vercel Skills CLI (1)
+
+- [`vercel-find-skills`](skills/vercel-find-skills/SKILL.md)
