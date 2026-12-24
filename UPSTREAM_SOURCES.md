@@ -88,6 +88,6 @@ A submodule is a pointer to the upstream repository at a specific commit; it doe
 
 ## Safety and scope
 
-These **35 pinned source repositories** include development workflows, coding guidance, design, accessibility, privacy, security engineering, QA, testing, and multi-agent methods. Treat imported instructions as third-party content: review before executing commands or scripts. This library does not execute code during import.
+These **43 pinned source repositories** include development workflows, coding guidance, design, accessibility, privacy, security engineering, QA, testing, and multi-agent methods. Treat imported instructions as third-party content: review before executing commands or scripts. This library does not execute code during import.
 
 Snapshot date: 2026-12-24.
