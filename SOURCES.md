@@ -2,7 +2,7 @@
 
 ## Directly mirrored skill definitions
 
-The root `skills/` directory contains **345 skill folders**. Every folder has a `SKILL.md` and a companion `SOURCE.md` identifying its upstream repository, exact source path, pinned commit, license, and import notes. Counts below are folder counts, not unique concepts: a small number of related skills are intentionally kept as separate namespaced imports from different sources.
+The root `skills/` directory contains **364 skill folders**. Every folder has a `SKILL.md` and a companion `SOURCE.md` identifying its upstream repository, exact source path, pinned commit, license, and import notes. Counts below are folder counts, not unique concepts: a small number of related skills are intentionally kept as separate namespaced imports from different sources.
 
 | Source collection | Direct skill folders | License / attribution |
 |---|---:|---|
@@ -25,11 +25,11 @@ The root `skills/` directory contains **345 skill folders**. Every folder has a 
 | Google Gemini CLI | 13 | Apache-2.0 |
 | Google Agent Development Kit (ADK) | 11 | Apache-2.0 |
 | OpenAI Codex | 7 | Apache-2.0; sample skill files |
-| OpenAI Agents SDK | 14 | MIT |
-| Microsoft Playwright | 8 | Apache-2.0 |
-| OpenHands | 8 | MIT |
+| OpenAI Agents SDK | 27 | MIT |
+| Microsoft Playwright | 13 | Apache-2.0 |
+| OpenHands | 9 | MIT |
 | LangChain DeepAgents | 10 | MIT |
-| **Total** | **345** | Multiple independent licenses |
+| **Total** | **364** | Multiple independent licenses |
 
 ## Preserved license notices
 
