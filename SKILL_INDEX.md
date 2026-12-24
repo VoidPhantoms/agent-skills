@@ -1,10 +1,10 @@
 # Skill Index
 
-This file lists the **324 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **345 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
 
 ---
 
-**324 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
+**345 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
 
 ## Anthropic (18)
 
@@ -349,7 +349,7 @@ This file lists the **324 skill folders copied directly into `skills/`**. It is 
 
 ## Index validation
 
-The top-level `skills/` directory currently contains **324 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
+The top-level `skills/` directory currently contains **345 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
 
 
 ## Additional engineering and automation skills (3)
@@ -424,4 +424,33 @@ The top-level `skills/` directory currently contains **324 unique skill folders*
 - [`deepagents-thread-inspector`](skills/deepagents-thread-inspector/SKILL.md)
 - [`deepagents-web-research`](skills/deepagents-web-research/SKILL.md)
 
-The 324 count is the number of direct skill folders under `skills/`. It includes selected skill files from official source repositories and retains separate namespaced copies where appropriate. Complete source trees and supporting documents remain pinned under `sources/`.
+The 345 count is the number of direct skill folders under `skills/`. It includes selected skill files from official source repositories and retains separate namespaced copies where appropriate. Complete source trees and supporting documents remain pinned under `sources/`.
+
+
+## OpenAI Codex — official workflows and skill tooling (7)
+
+- [`codex-create-statusline`](skills/codex-create-statusline/SKILL.md)
+- [`codex-imagegen`](skills/codex-imagegen/SKILL.md)
+- [`codex-match-settings-to-task`](skills/codex-match-settings-to-task/SKILL.md)
+- [`codex-openai-docs`](skills/codex-openai-docs/SKILL.md)
+- [`codex-review-agent`](skills/codex-review-agent/SKILL.md)
+- [`codex-skill-creator`](skills/codex-skill-creator/SKILL.md)
+- [`codex-skill-installer`](skills/codex-skill-installer/SKILL.md)
+
+## OpenAI Agents SDK — implementation, release review and testing (14)
+
+- [`openai-agent-code-change-verification`](skills/openai-agent-code-change-verification/SKILL.md)
+- [`openai-agent-docs-sync`](skills/openai-agent-docs-sync/SKILL.md)
+- [`openai-agent-examples-run-analysis`](skills/openai-agent-examples-run-analysis/SKILL.md)
+- [`openai-agent-final-release-review`](skills/openai-agent-final-release-review/SKILL.md)
+- [`openai-agent-implementation-final-review`](skills/openai-agent-implementation-final-review/SKILL.md)
+- [`openai-agent-implementation-kickoff`](skills/openai-agent-implementation-kickoff/SKILL.md)
+- [`openai-agent-implementation-strategy`](skills/openai-agent-implementation-strategy/SKILL.md)
+- [`openai-agent-maintainer-review`](skills/openai-agent-maintainer-review/SKILL.md)
+- [`openai-agent-openai-knowledge`](skills/openai-agent-openai-knowledge/SKILL.md)
+- [`openai-agent-pr-draft-summary`](skills/openai-agent-pr-draft-summary/SKILL.md)
+- [`openai-agent-release-candidate-prep`](skills/openai-agent-release-candidate-prep/SKILL.md)
+- [`openai-agent-runtime-behavior-probe`](skills/openai-agent-runtime-behavior-probe/SKILL.md)
+- [`openai-agent-sensitive-logging-audit`](skills/openai-agent-sensitive-logging-audit/SKILL.md)
+- [`openai-agent-test-coverage-improver`](skills/openai-agent-test-coverage-improver/SKILL.md)
+
