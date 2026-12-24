@@ -1,10 +1,10 @@
 # Skill Index
 
-This file lists the **274 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **324 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
 
 ---
 
-**274 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
+**324 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
 
 ## Anthropic (18)
 
@@ -349,7 +349,7 @@ This file lists the **274 skill folders copied directly into `skills/`**. It is 
 
 ## Index validation
 
-The top-level `skills/` directory currently contains **274 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
+The top-level `skills/` directory currently contains **324 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
 
 
 ## Additional engineering and automation skills (3)
@@ -357,3 +357,71 @@ The top-level `skills/` directory currently contains **274 unique skill folders*
 - [`microsoft-typescript-report-issue`](skills/microsoft-typescript-report-issue/SKILL.md)
 - [`vercel-pr-labeling`](skills/vercel-pr-labeling/SKILL.md)
 - [`vercel-triage`](skills/vercel-triage/SKILL.md)
+
+
+## Google Gemini CLI — coding, review, evaluation and CI workflows (13)
+
+- [`gemini-cli-agent-tui`](skills/gemini-cli-agent-tui/SKILL.md)
+- [`gemini-cli-async-pr-review`](skills/gemini-cli-async-pr-review/SKILL.md)
+- [`gemini-cli-behavioral-evals`](skills/gemini-cli-behavioral-evals/SKILL.md)
+- [`gemini-cli-ci`](skills/gemini-cli-ci/SKILL.md)
+- [`gemini-cli-code-reviewer`](skills/gemini-cli-code-reviewer/SKILL.md)
+- [`gemini-cli-docs-changelog`](skills/gemini-cli-docs-changelog/SKILL.md)
+- [`gemini-cli-docs-writer`](skills/gemini-cli-docs-writer/SKILL.md)
+- [`gemini-cli-github-issue-creator`](skills/gemini-cli-github-issue-creator/SKILL.md)
+- [`gemini-cli-pr-address-comments`](skills/gemini-cli-pr-address-comments/SKILL.md)
+- [`gemini-cli-pr-creator`](skills/gemini-cli-pr-creator/SKILL.md)
+- [`gemini-cli-review-duplication`](skills/gemini-cli-review-duplication/SKILL.md)
+- [`gemini-cli-string-reviewer`](skills/gemini-cli-string-reviewer/SKILL.md)
+- [`gemini-cli-tui-tester`](skills/gemini-cli-tui-tester/SKILL.md)
+
+## Google Agent Development Kit — agent design, implementation and verification (11)
+
+- [`google-adk-agent-builder`](skills/google-adk-agent-builder/SKILL.md)
+- [`google-adk-architecture`](skills/google-adk-architecture/SKILL.md)
+- [`google-adk-debug`](skills/google-adk-debug/SKILL.md)
+- [`google-adk-git`](skills/google-adk-git/SKILL.md)
+- [`google-adk-review`](skills/google-adk-review/SKILL.md)
+- [`google-adk-sample-creator`](skills/google-adk-sample-creator/SKILL.md)
+- [`google-adk-setup`](skills/google-adk-setup/SKILL.md)
+- [`google-adk-style`](skills/google-adk-style/SKILL.md)
+- [`google-adk-unit-design`](skills/google-adk-unit-design/SKILL.md)
+- [`google-adk-unit-guide`](skills/google-adk-unit-guide/SKILL.md)
+- [`google-adk-verify-snippets`](skills/google-adk-verify-snippets/SKILL.md)
+
+## Microsoft Playwright — test analysis, trace debugging and browser tooling (8)
+
+- [`playwright-api-review`](skills/playwright-api-review/SKILL.md)
+- [`playwright-audit-deps`](skills/playwright-audit-deps/SKILL.md)
+- [`playwright-bisect-chromium`](skills/playwright-bisect-chromium/SKILL.md)
+- [`playwright-cli`](skills/playwright-cli/SKILL.md)
+- [`playwright-component-testing`](skills/playwright-component-testing/SKILL.md)
+- [`playwright-dev`](skills/playwright-dev/SKILL.md)
+- [`playwright-test-results`](skills/playwright-test-results/SKILL.md)
+- [`playwright-trace`](skills/playwright-trace/SKILL.md)
+
+## OpenHands — application development and verification (8)
+
+- [`openhands-desktop-electron`](skills/openhands-desktop-electron/SKILL.md)
+- [`openhands-e2e-testing`](skills/openhands-e2e-testing/SKILL.md)
+- [`openhands-frontend-api-contracts`](skills/openhands-frontend-api-contracts/SKILL.md)
+- [`openhands-frontend-development`](skills/openhands-frontend-development/SKILL.md)
+- [`openhands-local-stack-runtime`](skills/openhands-local-stack-runtime/SKILL.md)
+- [`openhands-pr-design-doc`](skills/openhands-pr-design-doc/SKILL.md)
+- [`openhands-telemetry-analytics`](skills/openhands-telemetry-analytics/SKILL.md)
+- [`openhands-verify-openhands`](skills/openhands-verify-openhands/SKILL.md)
+
+## LangChain DeepAgents — planning, coding, research and agent tooling (10)
+
+- [`deepagents-arxiv-search`](skills/deepagents-arxiv-search/SKILL.md)
+- [`deepagents-code-review`](skills/deepagents-code-review/SKILL.md)
+- [`deepagents-coding-prefs`](skills/deepagents-coding-prefs/SKILL.md)
+- [`deepagents-planning`](skills/deepagents-planning/SKILL.md)
+- [`deepagents-plugin-discovery`](skills/deepagents-plugin-discovery/SKILL.md)
+- [`deepagents-remember`](skills/deepagents-remember/SKILL.md)
+- [`deepagents-skill-creator`](skills/deepagents-skill-creator/SKILL.md)
+- [`deepagents-textual-screenshot`](skills/deepagents-textual-screenshot/SKILL.md)
+- [`deepagents-thread-inspector`](skills/deepagents-thread-inspector/SKILL.md)
+- [`deepagents-web-research`](skills/deepagents-web-research/SKILL.md)
+
+The 324 count is the number of direct skill folders under `skills/`. It includes selected skill files from official source repositories and retains separate namespaced copies where appropriate. Complete source trees and supporting documents remain pinned under `sources/`.
