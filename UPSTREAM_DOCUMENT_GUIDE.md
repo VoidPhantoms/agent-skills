@@ -86,6 +86,16 @@ These commands only list files. They do not execute imported scripts.
 | `sources/vercel-labs--skills` | Root README/LICENSE; CLI docs, supported-agent list, skill discovery, and automation workflows |
 | `sources/vercel-labs--design-systems-to-agent-skills` | Root README/LICENSE; extraction pipeline stages, generated examples, and validation guidance |
 
+
+| `sources/google-gemini--gemini-cli` | Root README/LICENSE; `.gemini/skills/`, CLI docs, package docs, tests, and extension examples |
+| `sources/google--adk-python` | Root README/LICENSE; `.agents/skills/`, ADK architecture/API docs, samples, tests, and integrations |
+| `sources/microsoft--playwright` | Root README/LICENSE; `.claude/skills/`, Playwright package tooling skills, docs, browser/test examples, and tests |
+| `sources/modelcontextprotocol--inspector` | Root README and current licensing-transition notice; inspect server/client testing, security advisories, and CLI/web/TUI docs. Reference-only until file-level license is reviewed |
+| `sources/modelcontextprotocol--typescript-sdk` | Root README and current licensing-transition notice; inspect v2 SDK docs, migration guides, examples, and SDK skills. Reference-only until file-level license is reviewed |
+| `sources/OpenHands--OpenHands` | Root README/LICENSE; `.agents/skills/`, Agent Canvas docs, frontend/API contracts, E2E tests, and runtime guides |
+| `sources/SWE-bench--SWE-bench` | Root README/LICENSE, benchmark docs, dataset descriptions, evaluation harness, and task-format specifications |
+| `sources/langchain-ai--deepagents` | Root README/LICENSE; `.agents/skills/`, built-in skill definitions, coding-agent examples, planning/research guides, and library docs |
+
 ## Quick search patterns
 
 From the repository root, for example:
