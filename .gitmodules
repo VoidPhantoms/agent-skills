@@ -1,0 +1,95 @@
+[submodule "sources/anthropics--skills"]
+	path = sources/anthropics--skills
+	url = https://github.com/anthropics/skills.git
+
+[submodule "sources/google--skills"]
+	path = sources/google--skills
+	url = https://github.com/google/skills.git
+
+[submodule "sources/google--agents-cli"]
+	path = sources/google--agents-cli
+	url = https://github.com/google/agents-cli.git
+
+[submodule "sources/google-labs-code--stitch-skills"]
+	path = sources/google-labs-code--stitch-skills
+	url = https://github.com/google-labs-code/stitch-skills.git
+
+[submodule "sources/microsoft--skills"]
+	path = sources/microsoft--skills
+	url = https://github.com/microsoft/skills.git
+
+[submodule "sources/github--awesome-copilot"]
+	path = sources/github--awesome-copilot
+	url = https://github.com/github/awesome-copilot.git
+
+[submodule "sources/github--spec-kit"]
+	path = sources/github--spec-kit
+	url = https://github.com/github/spec-kit.git
+
+[submodule "sources/github--gh-aw"]
+	path = sources/github--gh-aw
+	url = https://github.com/github/gh-aw.git
+
+[submodule "sources/openai--plugins"]
+	path = sources/openai--plugins
+	url = https://github.com/openai/plugins.git
+
+[submodule "sources/openai--codex"]
+	path = sources/openai--codex
+	url = https://github.com/openai/codex.git
+
+[submodule "sources/openai--openai-agents-python"]
+	path = sources/openai--openai-agents-python
+	url = https://github.com/openai/openai-agents-python.git
+
+[submodule "sources/openai--openai-cookbook"]
+	path = sources/openai--openai-cookbook
+	url = https://github.com/openai/openai-cookbook.git
+
+[submodule "sources/supabase--agent-skills"]
+	path = sources/supabase--agent-skills
+	url = https://github.com/supabase/agent-skills.git
+
+[submodule "sources/expo--skills"]
+	path = sources/expo--skills
+	url = https://github.com/expo/skills.git
+
+[submodule "sources/trailofbits--skills"]
+	path = sources/trailofbits--skills
+	url = https://github.com/trailofbits/skills.git
+
+[submodule "sources/obra--superpowers"]
+	path = sources/obra--superpowers
+	url = https://github.com/obra/superpowers.git
+
+[submodule "sources/mattpocock--skills"]
+	path = sources/mattpocock--skills
+	url = https://github.com/mattpocock/skills.git
+
+[submodule "sources/huggingface--skills"]
+	path = sources/huggingface--skills
+	url = https://github.com/huggingface/skills.git
+
+[submodule "sources/wshobson--agents"]
+	path = sources/wshobson--agents
+	url = https://github.com/wshobson/agents.git
+
+[submodule "sources/microsoft--playwright-mcp"]
+	path = sources/microsoft--playwright-mcp
+	url = https://github.com/microsoft/playwright-mcp.git
+
+[submodule "sources/ChromeDevTools--chrome-devtools-mcp"]
+	path = sources/ChromeDevTools--chrome-devtools-mcp
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
+
+[submodule "sources/browserbase--stagehand"]
+	path = sources/browserbase--stagehand
+	url = https://github.com/browserbase/stagehand.git
+
+[submodule "sources/browser-use--browser-use"]
+	path = sources/browser-use--browser-use
+	url = https://github.com/browser-use/browser-use.git
+
+[submodule "sources/agentskills--agentskills"]
+	path = sources/agentskills--agentskills
+	url = https://github.com/agentskills/agentskills.git
