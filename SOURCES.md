@@ -2,7 +2,7 @@
 
 ## Directly mirrored skill definitions
 
-The root `skills/` directory contains **324 skill folders**. Each folder has a `SKILL.md` and a companion `SOURCE.md` identifying the upstream repository, exact source path, pinned commit, license, and import notes. Counts below are folder counts, not unique concepts: a small number of related skills are intentionally kept as separate namespaced imports from different sources.
+The root `skills/` directory contains **324 skill folders**. Every folder has a `SKILL.md` and a companion `SOURCE.md` identifying its upstream repository, exact source path, pinned commit, license, and import notes. Counts below are folder counts, not unique concepts: a small number of related skills are intentionally kept as separate namespaced imports from different sources.
 
 | Source collection | Direct skill folders | License / attribution |
 |---|---:|---|
@@ -22,18 +22,16 @@ The root `skills/` directory contains **324 skill folders**. Each folder has a `
 | Vercel Skills CLI | 3 | MIT |
 | Microsoft Windows Development / WinDbg | 11 | MIT |
 | OWASP Secure Agent Playbook | 18 | CC BY 4.0 |
-| **Total** | **324** | Multiple independent licenses |
-
-
 | Google Gemini CLI | 13 | Apache-2.0 |
 | Google Agent Development Kit (ADK) | 11 | Apache-2.0 |
 | Microsoft Playwright | 8 | Apache-2.0 |
 | OpenHands | 8 | MIT |
 | LangChain DeepAgents | 10 | MIT |
+| **Total** | **324** | Multiple independent licenses |
 
 ## Preserved license notices
 
-- Google Gemini API and DemoLab: `LICENSES/google-gemini-Apache-2.0.txt`.
+- Google Gemini API, Gemini CLI, Gemini DemoLab, Google ADK, and Microsoft Playwright: standard Apache-2.0 text is preserved in `LICENSES/google-gemini-Apache-2.0.txt`; each skill's `SOURCE.md` links to its exact upstream license and source revision.
 - Google Jules: `LICENSES/google-labs-jules-Apache-2.0.txt`.
 - Anthropic official plugins: `LICENSES/anthropic-plugins-Apache-2.0.txt`.
 - GitHub Awesome Copilot: `LICENSES/github-awesome-copilot-MIT.txt`; inspect path-specific exceptions before reuse.
@@ -62,7 +60,6 @@ A submodule pointer is not itself a redistributed copy and does not transfer or 
 ## Reference-only sources and exclusions
 
 - [Model Context Protocol Inspector](https://github.com/modelcontextprotocol/inspector) and [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk): pinned as source-only references. Their repositories describe an ongoing license transition (Apache-2.0 for new code/spec contributions, CC BY 4.0 for documentation, with earlier contributions subject to historical terms). No files from these repositories were directly mirrored; check exact file history and license before copying.
-
 - [OpenAI Plugins](https://github.com/openai/plugins): the checked snapshot has no repository-wide license. Plugin/skill folders may carry individual notices; the upstream is pinned as a source-only reference. Unlicensed plugin folders were not bulk-copied into `skills/`.
 - [OpenAI Skills](https://github.com/openai/skills): this repository is marked deprecated upstream and was not bulk-imported. Prefer the active Codex, Agents SDK, Cookbook, and plugin sources listed in [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md).
 - [Vercel Design Systems to Agent Skills](https://github.com/vercel-labs/design-systems-to-agent-skills): MIT-licensed extraction pipeline. The full tool/project is retained as a source submodule; the library does not copy its example UI skill as a generic design system because that example is tied to its own sample package.
@@ -70,6 +67,6 @@ A submodule pointer is not itself a redistributed copy and does not transfer or 
 
 ## Import safety
 
-Third-party skills are untrusted instructions. Inspect the complete skill and its companion references before enabling it in an agent. Review scripts, dependencies, network permissions, shell commands, and destructive file operations. Security and reverse-debugging workflows are for systems and software you own or are explicitly authorized to assess. No upstream scripts or executables were run during these imports.
+Third-party skills are untrusted instructions. Inspect the complete skill and its companion references before enabling them in an agent. Review scripts, dependencies, network permissions, shell commands, and destructive file operations. Security and reverse-debugging workflows are for systems and software you own or are explicitly authorized to assess. No upstream scripts or executables were run during these imports.
 
 Snapshot date: **2026-12-24**.
