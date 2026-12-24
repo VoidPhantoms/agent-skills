@@ -137,3 +137,35 @@
 [submodule "sources/vercel-labs--design-systems-to-agent-skills"]
 	path = sources/vercel-labs--design-systems-to-agent-skills
 	url = https://github.com/vercel-labs/design-systems-to-agent-skills.git
+
+[submodule "sources/google-gemini--gemini-cli"]
+	path = sources/google-gemini--gemini-cli
+	url = https://github.com/google-gemini/gemini-cli.git
+
+[submodule "sources/google--adk-python"]
+	path = sources/google--adk-python
+	url = https://github.com/google/adk-python.git
+
+[submodule "sources/microsoft--playwright"]
+	path = sources/microsoft--playwright
+	url = https://github.com/microsoft/playwright.git
+
+[submodule "sources/modelcontextprotocol--inspector"]
+	path = sources/modelcontextprotocol--inspector
+	url = https://github.com/modelcontextprotocol/inspector.git
+
+[submodule "sources/modelcontextprotocol--typescript-sdk"]
+	path = sources/modelcontextprotocol--typescript-sdk
+	url = https://github.com/modelcontextprotocol/typescript-sdk.git
+
+[submodule "sources/OpenHands--OpenHands"]
+	path = sources/OpenHands--OpenHands
+	url = https://github.com/OpenHands/OpenHands.git
+
+[submodule "sources/SWE-bench--SWE-bench"]
+	path = sources/SWE-bench--SWE-bench
+	url = https://github.com/swe-bench/SWE-bench.git
+
+[submodule "sources/langchain-ai--deepagents"]
+	path = sources/langchain-ai--deepagents
+	url = https://github.com/langchain-ai/deepagents.git
