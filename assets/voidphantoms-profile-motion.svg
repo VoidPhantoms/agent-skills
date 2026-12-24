@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="560" viewBox="0 0 1800 560" role="img" aria-labelledby="t d">
+<title id="t">VoidPhantoms — Engineering with intent</title><desc id="d">A bright technical canvas with an animated blue and cyan orbital network around a geometric core.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F8FD"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163F70"/><stop offset=".52" stop-color="#267DBB"/><stop offset="1" stop-color="#55C4D5"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#72C9DE" stop-opacity="0"/><stop offset=".5" stop-color="#3A90C8" stop-opacity=".9"/><stop offset="1" stop-color="#72C9DE" stop-opacity="0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#A9DDF0" stop-opacity=".42"/><stop offset="1" stop-color="#A9DDF0" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#D8E7F2" stroke-width="1"/></pattern>
+ <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dy="8"/><feColorMatrix values="0 0 0 0 .08 0 0 0 0 .25 0 0 0 0 .4 0 0 0 .18 0"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <path id="orbitPath" d="M1275 280 C1275 150 1400 96 1518 145 C1640 196 1650 360 1510 414 C1388 462 1275 400 1275 280Z" fill="none"/>
+</defs>
+<rect width="1800" height="560" rx="18" fill="url(#bg)"/><rect width="1800" height="560" fill="url(#grid)" opacity=".64"/>
+<path d="M0 452 C245 350 425 520 680 430 S1080 350 1260 430 S1580 520 1800 410" fill="none" stroke="#DFEDF7" stroke-width="2"/>
+<path d="M0 86 C270 18 450 128 695 84 S1080 42 1280 112 S1600 142 1800 76" fill="none" stroke="#E3EFF7" stroke-width="2"/>
+<g transform="translate(108 0)">
+ <rect x="0" y="106" width="42" height="4" rx="2" fill="#2D7FB9"/>
+ <text x="56" y="114" fill="#5B7890" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">VOIDPHANTOMS / OPEN ENGINEERING</text>
+ <text x="0" y="230" fill="#153B60" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="750" letter-spacing="-3.5">Engineering,</text>
+ <text x="0" y="316" fill="#277EB7" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="750" letter-spacing="-3.5">with intent.</text>
+ <text x="3" y="374" fill="#5D7488" font-family="Arial,Helvetica,sans-serif" font-size="23">Agentic systems. Open knowledge. Verified builds.</text>
+ <g transform="translate(0 430)" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="1">
+  <rect width="190" height="42" rx="21" fill="#FFFFFF" stroke="#D5E6F1"/><text x="95" y="27" text-anchor="middle" fill="#285E87">AGENTIC SYSTEMS</text>
+  <rect x="204" width="190" height="42" rx="21" fill="#FFFFFF" stroke="#D5E6F1"/><text x="299" y="27" text-anchor="middle" fill="#285E87">OPEN KNOWLEDGE</text>
+  <rect x="408" width="182" height="42" rx="21" fill="#FFFFFF" stroke="#D5E6F1"/><text x="499" y="27" text-anchor="middle" fill="#285E87">VERIFIED BUILDS</text>
+ </g>
+</g>
+<g opacity=".8" stroke="#B9D6E9" stroke-width="1.7" fill="none"><path d="M1040 280H1170L1230 185H1370L1435 280H1780"/><path d="M1040 280H1170L1230 375H1370L1435 280H1780"/><path d="M1090 150H1200L1260 105H1420"/><path d="M1090 410H1200L1260 455H1420"/></g>
+<circle cx="1430" cy="280" r="252" fill="url(#halo)"/>
+<g fill="none" stroke="#B8D8EB"><ellipse cx="1430" cy="280" rx="210" ry="106" stroke-width="1.5" transform="rotate(-27 1430 280)"/><ellipse cx="1430" cy="280" rx="210" ry="106" stroke-width="1.5" transform="rotate(42 1430 280)"/><circle cx="1430" cy="280" r="166" stroke-width="1.6" stroke-dasharray="3 11"/><circle cx="1430" cy="280" r="132" stroke-width="2" stroke="#D3E5F1"/></g>
+<g transform="translate(1430 280)" filter="url(#shadow)"><circle r="105" fill="#FFFFFF" stroke="#C9DFEE" stroke-width="2"/><path d="M0-88 88 0 0 88-88 0Z" fill="#EAF4FA" stroke="#A7C9E0" stroke-width="2"/><path d="M0-65 65 0 0 65-65 0Z" fill="url(#blue)" stroke="#FFFFFF" stroke-width="5"><animate attributeName="opacity" values="1;.86;1" dur="5s" repeatCount="indefinite"/></path><path d="M0-29 29 0 0 29-29 0Z" fill="#FFFFFF"/><circle r="7" fill="#59BED2"><animate attributeName="r" values="7;11;7" dur="3.2s" repeatCount="indefinite"/></circle></g>
+<path d="M1170 280H1700" fill="none" stroke="url(#glow)" stroke-width="3" stroke-dasharray="24 18"><animate attributeName="stroke-dashoffset" values="0;-168" dur="8s" repeatCount="indefinite"/></path>
+<g fill="#FFFFFF" stroke="#4E9BC8" stroke-width="2"><circle cx="1230" cy="185" r="7"/><circle cx="1230" cy="375" r="7"/><circle cx="1370" cy="105" r="6"/><circle cx="1370" cy="455" r="6"/><circle cx="1648" cy="174" r="7"/><circle cx="1648" cy="386" r="7"/></g>
+<g><circle r="8" fill="#43A8CE"><animateMotion dur="10s" repeatCount="indefinite"><mpath xlink:href="#orbitPath"/></animateMotion></circle><circle r="5" fill="#2D79B7"><animateMotion dur="13s" begin="-5s" repeatCount="indefinite"><mpath xlink:href="#orbitPath"/></animateMotion></circle><circle r="4" fill="#73C9D9"><animateMotion dur="16s" begin="-9s" repeatCount="indefinite"><mpath xlink:href="#orbitPath"/></animateMotion></circle></g>
+<g fill="#84BEDD" opacity=".85"><circle cx="1128" cy="117" r="4"/><circle cx="1722" cy="112" r="4"/><circle cx="1725" cy="450" r="3"/><circle cx="1090" cy="454" r="3"/><circle cx="1578" cy="62" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="1180" cy="492" r="4"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle></g>
+<rect x="1" y="1" width="1798" height="558" rx="18" fill="none" stroke="#D9E7F1" stroke-width="2"/>
+</svg>
