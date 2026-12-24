@@ -1,159 +1,218 @@
 <!--
-  VOIDPHANTOMS / AGENT SKILLS
-  A curated field manual for modern AI-assisted engineering.
+  VOIDPHANTOMS • AGENT SKILLS
+  Curated knowledge for ambitious builders.
 -->
 
 <div align="center">
 
 # ◈ VOIDPHANTOMS
+
 # AGENT SKILLS LIBRARY
 
-### Build smarter. Design sharper. Ship with confidence.
+### Think clearly. Build boldly. Verify everything.
 
-*A curated, source-attributed field library for AI agents, developers, designers, and technical teams.*
+*A curated library of practical AI-agent skills and engineering workflows from leading companies, engineering teams, open-source projects, and independent maintainers.*
 
 <br/>
 
-![Skills](https://img.shields.io/badge/Direct%20skills-364-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white)
-![Upstream sources](https://img.shields.io/badge/Upstream%20repos-43-0EA5E9?style=for-the-badge&logo=github&logoColor=white)
-![Source publishers](https://img.shields.io/badge/Publishers%20%26%20maintainers-24-14B8A6?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
-![License](https://img.shields.io/badge/Licensing-Mixed%20%26%20attributed-F59E0B?style=for-the-badge)
+![Direct skills](https://img.shields.io/badge/DIRECT%20SKILLS-364-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white)
+![Upstream repositories](https://img.shields.io/badge/PINNED%20REPOSITORIES-43-0EA5E9?style=for-the-badge&logo=github&logoColor=white)
+![Source owners](https://img.shields.io/badge/GITHUB%20SOURCE%20OWNERS-24-0F9D8A?style=for-the-badge&logo=github&logoColor=white)
+![Provenance](https://img.shields.io/badge/SKILL%20PROVENANCE-100%25-16A34A?style=for-the-badge)
 
-[Explore the Skills](SKILL_INDEX.md) · [Browse by Category](COLLECTION_INDEX.md) · [All Sources](UPSTREAM_SOURCES.md) · [Installation](INSTALLATION.md)
+[✦ Explore all skills](SKILL_INDEX.md)　·　[⌘ Browse by task](COLLECTION_INDEX.md)　·　[◎ Meet the sources](UPSTREAM_SOURCES.md)　·　[↓ Install](INSTALLATION.md)
 
 </div>
 
 ---
 
-## ✦ Welcome to your engineering advantage
+## ✨ A smarter starting point for your next build
 
-The **VoidPhantoms Agent Skills Library** brings together practical instructions, repeatable workflows, and full upstream project references from leading AI and open-source ecosystems.
+The **VoidPhantoms Agent Skills Library** is a carefully organized collection of reusable instructions, specialist workflows, and upstream project references for AI-assisted engineering.
 
-Use it to help an AI agent plan a project before writing code, create polished interfaces, build apps and websites, investigate bugs, test software, review security, and coordinate complex multi-agent work.
+Whether you are planning a product, building an Android app, designing a premium interface, securing an API, investigating a bug, testing a website, or coordinating multiple agents, this library gives you a structured place to start.
 
-This is more than a folder of prompts. It is a structured collection with source attribution, pinned upstream revisions, and navigation designed to help you find the right workflow quickly.
+It brings together work from major AI platforms, developer-tool companies, security organizations, open-source teams, and independent creators—with source attribution kept alongside every directly imported skill.
 
-## 📊 The library at a glance
+## 📈 The library, by the numbers
 
-| Collection metric | Current total | What it means |
+| | Collection | Verified count |
+|---|---|---:|
+| ◈ | Directly imported skill folders | **364** |
+| ⛓ | Pinned upstream repositories | **43** |
+| ⌘ | Distinct GitHub source owners | **24** |
+| ◉ | Preserved license texts | **19** |
+| ✓ | Direct skills with source records | **100%** |
+
+<sub>Snapshot: 24 December 2026. The 364 figure counts folders directly present in `skills/`; it is not a count of unique concepts. The 43 upstream repositories are separately pinned source trees and are not added to the direct-skill total.</sub>
+
+---
+
+## 🏢 Who contributes to this library?
+
+These are the **companies, engineering organizations, foundations, and project publishers whose skill collections are directly represented** in the 364 imported skill folders.
+
+<div align="center">
+
+[![Google](https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://github.com/google)
+[![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/anthropics)
+[![Microsoft](https://img.shields.io/badge/Microsoft-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/microsoft)
+[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/openai)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/github)
+[![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://github.com/expo)
+[![Trail of Bits](https://img.shields.io/badge/Trail%20of%20Bits-6D28D9?style=for-the-badge)](https://github.com/trailofbits)
+[![OWASP](https://img.shields.io/badge/OWASP-245A83?style=for-the-badge&logo=owasp&logoColor=white)](https://github.com/OWASP)
+[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)](https://github.com/supabase)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/vercel-labs)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)](https://github.com/langchain-ai)
+[![OpenHands](https://img.shields.io/badge/OpenHands-2563EB?style=for-the-badge)](https://github.com/OpenHands)
+
+</div>
+
+### Direct skills by publisher
+
+| Publisher / organization | Direct skills | Collections represented |
 |---|---:|---|
-| **Direct skills** | **364** | Skill folders in `skills/`, each with `SKILL.md` and `SOURCE.md` |
-| **Pinned upstream repositories** | **43** | Original repositories referenced under `sources/` |
-| **Source publishers / maintainers** | **24** | Distinct GitHub owners represented in the source register |
-| **License texts preserved** | **19** | License documents collected in `LICENSES/` |
-| **Direct skill provenance** | **100%** | Every direct skill folder has a source record |
+| **[Trail of Bits](https://github.com/trailofbits)** | **98** | Security analysis, vulnerability research, fuzzing, code review, and verification |
+| **[Google](https://github.com/google)** | **63** | Google Skills, Gemini API, Gemini CLI, DemoLab, Jules, ADK, and Google Labs Stitch |
+| **[Microsoft](https://github.com/microsoft)** | **44** | Waza, TypeScript, PostgreSQL, Windows development / WinDbg, and Playwright |
+| **[Anthropic](https://github.com/anthropics)** | **41** | Anthropic Skills and official Claude plugins |
+| **[OpenAI](https://github.com/openai)** | **34** | Codex and OpenAI Agents SDK workflows |
+| **[Expo](https://github.com/expo)** | **25** | Native app development, Expo modules, UI, routing, and EAS |
+| **[OWASP](https://github.com/OWASP)** | **18** | Agentic AI security, application security, threat modelling, and defensive reviews |
+| **[GitHub](https://github.com/github)** | **17** | Copilot workflows, agent architecture, planning, quality, and security |
+| **[LangChain](https://github.com/langchain-ai)** | **10** | DeepAgents planning, coding, research, and agent tooling |
+| **[OpenHands](https://github.com/OpenHands)** | **9** | Application development, frontend work, and verification |
+| **[Vercel](https://github.com/vercel-labs)** | **3** | Skills discovery and design-system workflows |
+| **[Supabase](https://github.com/supabase)** | **2** | Supabase and PostgreSQL best practices |
+| **Total** | **364** | **12 publisher families** |
 
-<sub>Counts reflect the repository snapshot dated 24 December 2026. Direct skills are folder counts, not a count of unique concepts; related skills and aliases may overlap. Upstream repositories are pinned references, not 43 additional direct skill folders.</sub>
+<sub>Counts are grouped from the direct-import table in [SOURCES.md](SOURCES.md). Google combines Google, Google Gemini, Google Labs, Jules, and ADK collections; Microsoft and Anthropic likewise combine their listed collections. These are publisher totals, not claims about unique skill concepts.</sub>
 
-## 🌐 Ecosystems represented
+### More upstream projects and independent creators
 
-The collection draws from official projects and respected open-source maintainers across these ecosystems:
+The wider source library also preserves pinned repositories from **Hugging Face**, **Browserbase / Stagehand**, **Browser Use**, **Chrome DevTools**, the **Model Context Protocol** community, the **Agent Skills** specification, and **SWE-bench**.
 
-- **AI platforms & agent tooling:** Google, Google Gemini, Anthropic, OpenAI, Microsoft, GitHub, Hugging Face, LangChain.
-- **Application & cloud development:** Supabase, Expo, Vercel, Microsoft, Google.
-- **Security & assurance:** Trail of Bits, OWASP, and defensive security communities.
-- **Automation & agent frameworks:** OpenHands, Browser Use, Stagehand, Chrome DevTools, Model Context Protocol projects.
-- **Engineering methods & standards:** Agent Skills specification, GitHub Spec Kit, Superpowers, SWE-bench, and independent maintainers.
+It also includes work from independent maintainers and community projects such as **Matt Pocock**, **Superpowers by obra**, and **wshobson/agents**. These sources are included in the 43-repository source map; they are not automatically counted as direct imports in the publisher table above.
 
-**24 source owners are represented** across the 43 pinned repositories. This includes companies, open-source organizations, project teams, and individual maintainers—not 24 companies.
+**Why this distinction matters:** a source repository can be pinned for reference without its contents being copied into `skills/`. See [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) for the full 43-repository register and exact pinned revisions.
 
-## 🧭 Find the right skill for the job
+---
 
-| Your goal | Explore |
+## 🧭 Explore by what you want to accomplish
+
+| Mission | What you will find |
 |---|---|
-| Plan before building: requirements, architecture, milestones | [Project planning & architecture](COLLECTION_INDEX.md) |
-| Build web apps, Android apps, APIs, and backend systems | [Application engineering](COLLECTION_INDEX.md) |
-| Create premium UI, design systems, responsive and touch-first interfaces | [UI/UX & interaction design](COLLECTION_INDEX.md) |
-| Improve privacy, authentication, encryption reviews, and secure configuration | [Security & privacy](COLLECTION_INDEX.md) |
-| Find bugs, diagnose failures, review code, and validate fixes | [Debugging & code quality](COLLECTION_INDEX.md) |
-| Test websites, browser flows, mobile experiences, and releases | [Testing & QA](COLLECTION_INDEX.md) |
-| Coordinate agents, automate workflows, and evaluate model output | [Agent workflows & evaluation](COLLECTION_INDEX.md) |
-| Create, package, and maintain reusable agent skills | [Skill authoring](COLLECTION_INDEX.md) |
+| **Plan before coding** | Product briefs, requirements, architecture, technical decisions, task breakdowns, and implementation plans |
+| **Build applications** | Android, web, frontend, backend, APIs, databases, cloud, and AI-powered applications |
+| **Design exceptional interfaces** | Design systems, responsive layouts, accessibility, visual direction, and touch-first experiences |
+| **Protect your project** | Authentication, authorization, secret handling, threat modelling, encryption review, and defensive security |
+| **Find and fix bugs** | Diagnostics, regression analysis, code review, root-cause investigation, and patch verification |
+| **Test like a team** | Browser automation, end-to-end tests, component tests, performance, accessibility, and release checks |
+| **Work with AI agents** | Multi-agent coordination, orchestration, prompting, evaluation, and automation |
+| **Create reusable skills** | Skill authoring, packaging, documentation, and distribution |
 
-### A few useful starting points
+**Open the [Collection Index](COLLECTION_INDEX.md)** for recommended starting points, or browse every direct import in the [Skill Index](SKILL_INDEX.md).
 
-- **Project planning:** [GitHub Spec Kit](sources/github--spec-kit), [Superpowers](sources/obra--superpowers)
-- **Visual design:** [Google Stitch](sources/google-labs-code--stitch-skills), [Vercel Design Systems](sources/vercel-labs--design-systems-to-agent-skills)
-- **Security review:** [Trail of Bits](sources/trailofbits--skills), [OWASP Secure Agent Playbook](sources/OWASP--secure-agent-playbook)
-- **Browser testing:** [Playwright](sources/microsoft--playwright), [Chrome DevTools MCP](sources/ChromeDevTools--chrome-devtools-mcp)
-- **Agent development:** [Google ADK](sources/google--adk-python), [OpenAI Agents SDK](sources/openai--openai-agents-python), [OpenHands](sources/OpenHands--OpenHands)
+### Featured starting points
 
-For every directly imported skill, open its `SKILL.md` for instructions and `SOURCE.md` for the original source, revision, license, and import notes.
+<div align="center">
+
+| Focus | Explore |
+|---|---|
+| 🧠 **Planning & architecture** | [GitHub Spec Kit](sources/github--spec-kit) · [Superpowers](sources/obra--superpowers) |
+| 🎨 **Design & frontend** | [Google Stitch](sources/google-labs-code--stitch-skills) · [Vercel design systems](sources/vercel-labs--design-systems-to-agent-skills) |
+| 🛡️ **Security engineering** | [Trail of Bits](sources/trailofbits--skills) · [OWASP](sources/OWASP--secure-agent-playbook) |
+| 🧪 **Browser testing** | [Microsoft Playwright](sources/microsoft--playwright) · [Chrome DevTools](sources/ChromeDevTools--chrome-devtools-mcp) |
+| 🤖 **Agent development** | [Google ADK](sources/google--adk-python) · [OpenAI Agents SDK](sources/openai--openai-agents-python) · [OpenHands](sources/OpenHands--OpenHands) |
+
+</div>
+
+---
 
 ## ⚡ Get started
 
-### Option 1 — Install one skill
+### 1. Install a single skill
 
-If you use a compatible Skills CLI, install a skill by its exact folder name:
+With a compatible Agent Skills CLI, install a skill by its exact folder name:
 
 ```bash
 npx skills@latest add VoidPhantoms/agent-skills --skill <skill-name>
 ```
 
-Find the exact name in the [Direct Skill Index](SKILL_INDEX.md).
+Find the exact skill name in [SKILL_INDEX.md](SKILL_INDEX.md).
 
-### Option 2 — Clone the library and all 43 upstream repositories
+### 2. Download the entire source library
 
-A normal GitHub ZIP download does **not** expand Git submodules. To fetch the direct skills plus the pinned upstream source trees and their accompanying documentation, use:
+A standard GitHub ZIP download does **not** expand Git submodules. To download the direct skills and initialize all 43 pinned upstream repositories—including their original documentation, examples, tests, scripts, and assets—use:
 
 ```bash
 git clone --recurse-submodules https://github.com/VoidPhantoms/agent-skills.git
 ```
 
-If you already cloned the repository:
+Already cloned it? Run:
 
 ```bash
 git submodule update --init --recursive
 ```
 
-The `skills/` folder contains the 364 directly imported skill folders. The `sources/` entries point to complete upstream repositories at pinned commits; they preserve original project layouts, documentation, examples, tests, scripts, and assets when submodules are initialized.
+### 3. Open the right file
 
-## 🗂️ Repository map
-
-| Path | What's inside |
-|---|---|
-| [`skills/`](skills/) | 364 directly imported skills with source records |
-| [`sources/`](UPSTREAM_SOURCES.md) | 43 pinned upstream repository references |
-| [`documents/`](documents/) | Supporting documents and collected reference material |
-| [`LICENSES/`](LICENSES/) | Preserved license texts |
-| [`SKILL_INDEX.md`](SKILL_INDEX.md) | Searchable list of all 364 direct skills |
-| [`COLLECTION_INDEX.md`](COLLECTION_INDEX.md) | Browse by engineering task and category |
-| [`SOURCES.md`](SOURCES.md) | Direct import counts, license notes, and exclusions |
-| [`UPSTREAM_SOURCES.md`](UPSTREAM_SOURCES.md) | Upstream repositories, pinned commits, and source notes |
-| [`UPSTREAM_DOCUMENT_GUIDE.md`](UPSTREAM_DOCUMENT_GUIDE.md) | Guide to original documentation and source trees |
-| [`INSTALLATION.md`](INSTALLATION.md) | Installation and recursive download instructions |
-| [`SECURITY_POLICY.md`](SECURITY_POLICY.md) | Security and safe-use guidance |
-
-## 🛡️ Trust, safety & licensing
-
-A useful skill should be understandable, traceable, and safe to evaluate.
-
-- **Know the source:** every direct skill includes a `SOURCE.md` provenance record.
-- **Review before running:** third-party instructions, scripts, and dependencies are untrusted until reviewed.
-- **Defensive security only:** security testing and reverse-debugging workflows are intended for systems and code you own or are authorized to assess.
-- **No automatic execution:** imported upstream scripts were not run as part of collection.
-- **Protect secrets:** never place passwords, API keys, tokens, private URLs, or personal data in prompts, logs, or commits.
-
-### Licensing is not one-size-fits-all
-
-There is **no single license for the entire library**. Each imported file and upstream repository remains subject to its own license, attribution requirements, and any path-specific exceptions. A Git submodule pointer does not grant redistribution rights or change the upstream license.
-
-Before copying, modifying, or redistributing material, read [SOURCES.md](SOURCES.md), [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md), the relevant `SOURCE.md`, and the original license. Some repositories are intentionally source-only references. In particular, the MCP Inspector and MCP TypeScript SDK are pinned as reference-only while their licensing history is reviewed.
-
-## 🔭 Project scope
-
-This is a curated snapshot of useful public agent and engineering resources—not a claim that every skill, repository, or document on the internet has been discovered. Upstream projects evolve, so pinned revisions provide a reproducible reference point; review the source register before updating or relying on newer versions.
+- `SKILL.md` — the actual instructions for a skill.
+- `SOURCE.md` — where that skill came from, its source revision, license, and import notes.
 
 ---
 
+## 🗂️ Inside the repository
+
+| Path | Purpose |
+|---|---|
+| [`skills/`](skills/) | 364 direct skill folders; each has `SKILL.md` and `SOURCE.md` |
+| [`sources/`](UPSTREAM_SOURCES.md) | 43 pinned upstream Git repositories |
+| [`documents/`](documents/) | Supporting documents and reference material |
+| [`LICENSES/`](LICENSES/) | Preserved upstream license texts |
+| [`SKILL_INDEX.md`](SKILL_INDEX.md) | Complete list of direct skills |
+| [`COLLECTION_INDEX.md`](COLLECTION_INDEX.md) | Task-focused navigation |
+| [`SOURCES.md`](SOURCES.md) | Direct import totals, license notes, and exclusions |
+| [`UPSTREAM_SOURCES.md`](UPSTREAM_SOURCES.md) | Source owners, repositories, revisions, and licensing |
+| [`UPSTREAM_DOCUMENT_GUIDE.md`](UPSTREAM_DOCUMENT_GUIDE.md) | Where to find upstream docs, tests, scripts, and examples |
+| [`INSTALLATION.md`](INSTALLATION.md) | Installation and full download guide |
+| [`SECURITY_POLICY.md`](SECURITY_POLICY.md) | Safe-use and security guidance |
+
+---
+
+## 🔐 Provenance, safety & licensing
+
+A skill should be useful—and traceable.
+
+- **Traceable by design:** every direct skill folder has a `SOURCE.md` provenance record.
+- **Review before use:** third-party instructions, scripts, dependencies, and network access are untrusted until inspected.
+- **Defensive security only:** security testing and reverse-debugging workflows are intended for systems and code you own or are authorized to assess.
+- **No automatic execution:** upstream scripts were not run as part of these imports.
+- **Keep secrets private:** do not place passwords, API keys, tokens, private URLs, or personal data in prompts, logs, or commits.
+
+### One library, multiple licenses
+
+There is **no single license covering the entire collection**. Each imported file and upstream repository remains subject to its own license, attribution requirements, and path-specific exceptions. A Git submodule pointer does not grant redistribution rights or change an upstream license.
+
+Before copying or redistributing material, check [SOURCES.md](SOURCES.md), [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md), the relevant `SOURCE.md`, and the original license. Some projects are preserved as source-only references. The Model Context Protocol Inspector and TypeScript SDK are reference-only while their licensing history is reviewed.
+
+---
+
+## ◈ The idea behind the library
+
+Great engineering is not just writing code quickly. It is choosing the right approach, making good design decisions, protecting what matters, testing assumptions, and verifying the result.
+
+This collection is built to make those habits easier to reuse—with skills from real projects, clear provenance, and a navigable source trail.
+
 <div align="center">
 
-### ◈ Made for people who build with intent.
+### BUILD WITH INTENT. SHIP WITH CONFIDENCE.
 
-**VoidPhantoms · Agent Skills Library**
+**VOIDPHANTOMS · AGENT SKILLS LIBRARY**
 
-[GitHub Repository](https://github.com/VoidPhantoms/agent-skills) · [Skill Index](SKILL_INDEX.md) · [Source Register](UPSTREAM_SOURCES.md)
+[Explore the 364 skills](SKILL_INDEX.md)　·　[Browse all 43 sources](UPSTREAM_SOURCES.md)　·　[View repository](https://github.com/VoidPhantoms/agent-skills)
 
-<sub>Snapshot: 24 December 2026 · 364 direct skills · 43 upstream repositories · 24 source owners</sub>
+<sub>Snapshot: 24 December 2026 · 364 direct skills · 43 pinned repositories · 24 GitHub source owners</sub>
 
 </div>
