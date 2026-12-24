@@ -2,7 +2,7 @@
 
 ## Directly mirrored skill definitions
 
-The root `skills/` directory contains **324 skill folders**. Every folder has a `SKILL.md` and a companion `SOURCE.md` identifying its upstream repository, exact source path, pinned commit, license, and import notes. Counts below are folder counts, not unique concepts: a small number of related skills are intentionally kept as separate namespaced imports from different sources.
+The root `skills/` directory contains **345 skill folders**. Every folder has a `SKILL.md` and a companion `SOURCE.md` identifying its upstream repository, exact source path, pinned commit, license, and import notes. Counts below are folder counts, not unique concepts: a small number of related skills are intentionally kept as separate namespaced imports from different sources.
 
 | Source collection | Direct skill folders | License / attribution |
 |---|---:|---|
@@ -24,10 +24,12 @@ The root `skills/` directory contains **324 skill folders**. Every folder has a 
 | OWASP Secure Agent Playbook | 18 | CC BY 4.0 |
 | Google Gemini CLI | 13 | Apache-2.0 |
 | Google Agent Development Kit (ADK) | 11 | Apache-2.0 |
+| OpenAI Codex | 7 | Apache-2.0; sample skill files |
+| OpenAI Agents SDK | 14 | MIT |
 | Microsoft Playwright | 8 | Apache-2.0 |
 | OpenHands | 8 | MIT |
 | LangChain DeepAgents | 10 | MIT |
-| **Total** | **324** | Multiple independent licenses |
+| **Total** | **345** | Multiple independent licenses |
 
 ## Preserved license notices
 
@@ -40,6 +42,8 @@ The root `skills/` directory contains **324 skill folders**. Every folder has a 
 - Microsoft PostgreSQL: `LICENSES/microsoft-postgres-MIT.txt`.
 - Microsoft Win Dev: `LICENSES/Microsoft-Win-Dev-Skills-MIT.txt`.
 - OpenHands: `LICENSES/OpenHands-MIT.txt`.
+- OpenAI Codex: `LICENSES/OpenAI-Codex-Apache-2.0.txt`.
+- OpenAI Agents SDK: `LICENSES/OpenAI-Agents-SDK-MIT.txt`.
 - LangChain DeepAgents: `LICENSES/LangChain-DeepAgents-MIT.txt`.
 - OWASP Secure Agent Playbook: `LICENSES/OWASP-Secure-Agent-Playbook-CC-BY-4.0.txt`.
 - Vercel Skills CLI: `LICENSES/vercel-skills-MIT.txt`.
