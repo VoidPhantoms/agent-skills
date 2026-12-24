@@ -1,10 +1,10 @@
 # Skill Index
 
-This file lists the **345 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **364 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
 
 ---
 
-**345 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
+**364 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
 
 ## Anthropic (18)
 
@@ -349,7 +349,7 @@ This file lists the **345 skill folders copied directly into `skills/`**. It is 
 
 ## Index validation
 
-The top-level `skills/` directory currently contains **345 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
+The top-level `skills/` directory currently contains **364 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
 
 
 ## Additional engineering and automation skills (3)
@@ -424,7 +424,7 @@ The top-level `skills/` directory currently contains **345 unique skill folders*
 - [`deepagents-thread-inspector`](skills/deepagents-thread-inspector/SKILL.md)
 - [`deepagents-web-research`](skills/deepagents-web-research/SKILL.md)
 
-The 345 count is the number of direct skill folders under `skills/`. It includes selected skill files from official source repositories and retains separate namespaced copies where appropriate. Complete source trees and supporting documents remain pinned under `sources/`.
+The 364 count is the number of direct skill folders under `skills/`. It includes selected skill files from official source repositories and retains separate namespaced copies where appropriate. Complete source trees and supporting documents remain pinned under `sources/`.
 
 
 ## OpenAI Codex — official workflows and skill tooling (7)
@@ -454,3 +454,36 @@ The 345 count is the number of direct skill folders under `skills/`. It includes
 - [`openai-agent-sensitive-logging-audit`](skills/openai-agent-sensitive-logging-audit/SKILL.md)
 - [`openai-agent-test-coverage-improver`](skills/openai-agent-test-coverage-improver/SKILL.md)
 
+
+
+## Microsoft Playwright — browser automation, component testing and trace analysis (5)
+
+- [`microsoft-playwright-api-review`](skills/microsoft-playwright-api-review/SKILL.md)
+- [`microsoft-playwright-cli`](skills/microsoft-playwright-cli/SKILL.md)
+- [`microsoft-playwright-component-testing`](skills/microsoft-playwright-component-testing/SKILL.md)
+- [`microsoft-playwright-test-results`](skills/microsoft-playwright-test-results/SKILL.md)
+- [`microsoft-playwright-trace`](skills/microsoft-playwright-trace/SKILL.md)
+
+## OpenAI Agents SDK — implementation, maintenance, review and release workflows (13)
+
+- [`openai-agents-code-change-verification`](skills/openai-agents-code-change-verification/SKILL.md)
+- [`openai-agents-docs-sync`](skills/openai-agents-docs-sync/SKILL.md)
+- [`openai-agents-examples-run-analysis`](skills/openai-agents-examples-run-analysis/SKILL.md)
+- [`openai-agents-final-release-review`](skills/openai-agents-final-release-review/SKILL.md)
+- [`openai-agents-implementation-final-review`](skills/openai-agents-implementation-final-review/SKILL.md)
+- [`openai-agents-implementation-kickoff`](skills/openai-agents-implementation-kickoff/SKILL.md)
+- [`openai-agents-implementation-strategy`](skills/openai-agents-implementation-strategy/SKILL.md)
+- [`openai-agents-maintainer-review`](skills/openai-agents-maintainer-review/SKILL.md)
+- [`openai-agents-pr-draft-summary`](skills/openai-agents-pr-draft-summary/SKILL.md)
+- [`openai-agents-release-candidate-prep`](skills/openai-agents-release-candidate-prep/SKILL.md)
+- [`openai-agents-runtime-behavior-probe`](skills/openai-agents-runtime-behavior-probe/SKILL.md)
+- [`openai-agents-sensitive-logging-audit`](skills/openai-agents-sensitive-logging-audit/SKILL.md)
+- [`openai-agents-test-coverage-improver`](skills/openai-agents-test-coverage-improver/SKILL.md)
+
+## OpenHands — runtime verification (1)
+
+- [`openhands-verify-runtime`](skills/openhands-verify-runtime/SKILL.md)
+
+## Index verification
+
+This index contains **364 unique skill folders**. Every folder under `skills/` has both `SKILL.md` and `SOURCE.md`. The upstream source projects and additional complete documentation are preserved as 43 pinned Git submodules; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
