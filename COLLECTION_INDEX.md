@@ -1,6 +1,6 @@
 # Collection Index
 
-This index maps skills and source collections to engineering tasks. The root `skills/` directory contains **345 directly mirrored skill folders**, each with a provenance file. Another **43 pinned upstream repositories** are available as Git submodules under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The submodules retain full upstream project trees; not every file is duplicated into the direct `skills/` directory.
+This index maps skills and source collections to engineering tasks. The root `skills/` directory contains **364 directly mirrored skill folders**, each with a provenance file. Another **43 pinned upstream repositories** are available as Git submodules under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The submodules retain full upstream project trees; not every file is duplicated into the direct `skills/` directory.
 
 | Area | Strong starting points in this repository |
 |---|---|
@@ -20,7 +20,7 @@ This index maps skills and source collections to engineering tasks. The root `sk
 
 ## Direct skill index
 
-Browse all 345 direct imports in [SKILL_INDEX.md](SKILL_INDEX.md). Every skill folder has a companion `SOURCE.md` containing its source repository, original path, pinned commit, license, and completeness note.
+Browse all 364 direct imports in [SKILL_INDEX.md](SKILL_INDEX.md). Every skill folder has a companion `SOURCE.md` containing its source repository, original path, pinned commit, license, and completeness note.
 
 ## Full source catalogues and documents
 
