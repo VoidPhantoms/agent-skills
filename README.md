@@ -4,7 +4,7 @@ A curated, source-attributed library of AI-agent skills, engineering workflows, 
 
 ## What is inside
 
-- **324 directly mirrored skill folders** in `skills/`. Each folder contains a `SKILL.md` instruction file and a `SOURCE.md` provenance record.
+- **364 directly mirrored skill folders** in `skills/`. Each folder contains a `SKILL.md` instruction file and a `SOURCE.md` provenance record.
 - **43 pinned upstream repositories** under `sources/`, recorded as Git submodules at exact commits. They preserve upstream project structures, documentation, reference material, tests, examples, and companion assets when recursively cloned.
 - A searchable [Direct Skill Index](SKILL_INDEX.md), [Collection Index](COLLECTION_INDEX.md), [Source and License Register](SOURCES.md), and [Pinned Upstream Source Register](UPSTREAM_SOURCES.md).
 
@@ -67,4 +67,4 @@ Some repositories are deliberately source-only because licensing varies by folde
 
 MCP Inspector and the MCP TypeScript SDK are pinned as reference-only sources while their licensing transition is in progress.
 
-Snapshot updated: **2026-12-24**. The direct `skills/` directory contains **324 skill folders**. The source library contains **43 pinned upstream repositories**. The collection is a curated scan of relevant maintained sources, not a claim that every public repository or every skill on the internet has been found.
+Snapshot updated: **2026-12-24**. The direct `skills/` directory contains **364 skill folders**. The source library contains **43 pinned upstream repositories**. The collection is a curated scan of relevant maintained sources, not a claim that every public repository or every skill on the internet has been found.
