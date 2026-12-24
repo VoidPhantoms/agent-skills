@@ -163,7 +163,7 @@ See [INSTALLATION.md](INSTALLATION.md) for more details.
 | [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md) | Guide to original source documentation |
 | [INSTALLATION.md](INSTALLATION.md) | Install and full-download instructions |
 | [PROFILE_README.md](PROFILE_README.md) | Matching GitHub profile README |
-| [PROFILE_SETUP.md](PROFILE_SETUP.md) | Profile activation guide |
+| [PROFILE_SETUP.md](PROFILE_SETUP.md) | Profile README maintenance and account-settings guide |
 | [VISUAL_IDENTITY.md](VISUAL_IDENTITY.md) | Brand tokens, motion and README visual rules |
 | [assets/](assets/) | Static and animated visual identity assets |
 
