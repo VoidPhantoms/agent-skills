@@ -4,17 +4,17 @@ A curated, source-attributed library of AI-agent skills, engineering workflows, 
 
 ## What is inside
 
-- **274 directly mirrored skill folders** in `skills/`. Each folder contains a `SKILL.md` instruction file and a `SOURCE.md` provenance record.
-- **35 pinned upstream repositories** under `sources/`, recorded as Git submodules at exact commits. They preserve upstream project structures, documentation, reference material, tests, examples, and companion assets when recursively cloned.
+- **324 directly mirrored skill folders** in `skills/`. Each folder contains a `SKILL.md` instruction file and a `SOURCE.md` provenance record.
+- **43 pinned upstream repositories** under `sources/`, recorded as Git submodules at exact commits. They preserve upstream project structures, documentation, reference material, tests, examples, and companion assets when recursively cloned.
 - A searchable [Direct Skill Index](SKILL_INDEX.md), [Collection Index](COLLECTION_INDEX.md), [Source and License Register](SOURCES.md), and [Pinned Upstream Source Register](UPSTREAM_SOURCES.md).
 
-The collection spans Google Gemini and Jules, Anthropic skills and official plugins, GitHub Copilot and agentic workflows, OWASP defensive security, Microsoft Waza/TypeScript/PostgreSQL/WinDbg, Supabase, Expo, Trail of Bits, Vercel, browser automation, and the Agent Skills specification. The direct-folder count includes namespaced aliases where two compatible source collections expose the same or similar skill concept; it is not a count of unique concepts.
+The collection spans Gemini CLI and API, Google's Agent Development Kit and Jules, Anthropic skills and official plugins, GitHub Copilot and agentic workflows, OWASP defensive security, Microsoft Waza/TypeScript/PostgreSQL/WinDbg/Playwright, OpenHands, LangChain DeepAgents, Supabase, Expo, Trail of Bits, Vercel, browser automation, and the Agent Skills specification. The direct-folder count includes namespaced aliases where two compatible source collections expose the same or similar skill concept; it is not a count of unique concepts.
 
 Start with the [Collection Index](COLLECTION_INDEX.md) to choose a workflow, or open the [Direct Skill Index](SKILL_INDEX.md) to browse every direct import.
 
 ## Download the complete library and all source documentation
 
-A regular GitHub ZIP download does **not** expand Git submodules. To fetch all 35 pinned source repositories and their complete upstream trees:
+A regular GitHub ZIP download does **not** expand Git submodules. To fetch all 43 pinned source repositories and their complete upstream trees:
 
 ```bash
 git clone --recurse-submodules https://github.com/VoidPhantoms/agent-skills.git
@@ -65,4 +65,6 @@ Some repositories are deliberately source-only because licensing varies by folde
 - Some skills require host-specific plugins, connectors, credentials, or companion files. Read the full skill and its upstream references before use.
 - Keep tokens, passwords, API keys, private URLs, and personal data out of prompts, logs, reports, and commits.
 
-Snapshot updated: **2026-12-24**. The direct `skills/` directory contains **274 skill folders**. The source library contains **35 pinned upstream repositories**. The collection is a curated scan of relevant maintained sources, not a claim that every public repository or every skill on the internet has been found.
+MCP Inspector and the MCP TypeScript SDK are pinned as reference-only sources while their licensing transition is in progress.
+
+Snapshot updated: **2026-12-24**. The direct `skills/` directory contains **324 skill folders**. The source library contains **43 pinned upstream repositories**. The collection is a curated scan of relevant maintained sources, not a claim that every public repository or every skill on the internet has been found.
