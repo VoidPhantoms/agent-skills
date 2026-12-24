@@ -1,10 +1,10 @@
 # Skill Index
 
-This file lists the **271 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **274 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
 
 ---
 
-**271 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
+**274 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
 
 ## Anthropic (18)
 
@@ -349,4 +349,11 @@ This file lists the **271 skill folders copied directly into `skills/`**. It is 
 
 ## Index validation
 
-The top-level `skills/` directory currently contains **271 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
+The top-level `skills/` directory currently contains **274 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
+
+
+## Additional engineering and automation skills (3)
+
+- [`microsoft-typescript-report-issue`](skills/microsoft-typescript-report-issue/SKILL.md)
+- [`vercel-pr-labeling`](skills/vercel-pr-labeling/SKILL.md)
+- [`vercel-triage`](skills/vercel-triage/SKILL.md)
