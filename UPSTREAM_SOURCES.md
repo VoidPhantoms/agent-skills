@@ -42,6 +42,16 @@ This repository pins the upstream repositories listed below as Git submodules. E
 | `vercel-labs/skills` | 5 | MIT; includes two automation workflow copies | `cf40f6eb937e8ec9212250622e95d59b276f6802` | `sources/vercel-labs--skills` |
 | `vercel-labs/design-systems-to-agent-skills` | 1 | MIT; example skill only | `0e541bc7a8eb8e86e6b1c93fac7cf21588d487da` | `sources/vercel-labs--design-systems-to-agent-skills` |
 
+
+| `google-gemini/gemini-cli` | 25 | Apache-2.0 | `65067659da4db7a7f354379b7aa118b3cf2b749a` | `sources/google-gemini--gemini-cli` |
+| `google/adk-python` | 21 | Apache-2.0 | `229e79b64a74cfabbec5672c37380e4289f97979` | `sources/google--adk-python` |
+| `microsoft/playwright` | 12 | Apache-2.0 | `2f0ecd695e14ee0ea228030fe382326150d27805` | `sources/microsoft--playwright` |
+| `modelcontextprotocol/inspector` | 12 | Licensing transition; source-only | `635d44578c626287ecc31344199f28aaa1372c36` | `sources/modelcontextprotocol--inspector` |
+| `modelcontextprotocol/typescript-sdk` | 7 | Licensing transition; source-only | `09a097deb995baa66467bf044d21b62c1f9a0eef` | `sources/modelcontextprotocol--typescript-sdk` |
+| `OpenHands/OpenHands` | 8 | MIT | `1c8c6af540273c37ba3d576f98e2f6e8802b894c` | `sources/OpenHands--OpenHands` |
+| `swe-bench/SWE-bench` | 0 | MIT | `02e7a74ffd0b707aab73d203fe87bdc7c76afc8e` | `sources/SWE-bench--SWE-bench` |
+| `langchain-ai/deepagents` | 25 | MIT | `585440d110443e3cb0a2d4757a9ada14776049f1` | `sources/langchain-ai--deepagents` |
+
 ## Download every pinned source locally
 
 Clone the library and all submodules:
@@ -67,6 +77,7 @@ git submodule update --remote --recursive
 A submodule is a pointer to the upstream repository at a specific commit; it does **not** relicense or transfer ownership of that repository's content. Keep each upstream license, attribution, and any per-skill license when copying or redistributing files from a submodule.
 
 - `openai/plugins` has no repository-level license identified in the checked snapshot. Its individual plugin/skill folders carry different license notices; this source is included as a pinned reference only. Do not copy unlicensed plugin folders into the top-level library.
+- The Model Context Protocol repositories are undergoing a licensing transition. New code/specification contributions are Apache-2.0 and documentation contributions (excluding specifications) are CC BY 4.0; earlier contributions may remain under prior terms. These source pointers are reference-only and their files were not mirrored.
 - The Agent Skills specification repository contains code under Apache 2.0 and documentation under CC BY 4.0; check the license in the exact directory before copying.
 - Some other repositories contain per-skill or per-plugin license overrides. Those override the repository-level default for the affected path.
 
