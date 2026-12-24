@@ -1,6 +1,6 @@
 # Upstream Document Guide
 
-This guide explains how to find the **complete documentation and companion files** belonging to the pinned upstream projects.
+This guide explains how to find the **complete documentation and companion files** belonging to the pinned upstream projects. The library currently includes **324 directly indexed skill folders** and **43 pinned upstream source repositories**.
 
 ## Two different layers
 
