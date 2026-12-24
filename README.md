@@ -10,6 +10,10 @@
     <img src="assets/voidphantoms-agent-skills-motion.svg" alt="VoidPhantoms Agentic Skills Library" width="100%">
   </a>
 
+  <h1>VoidPhantoms Agent Skills Library</h1>
+  <p><em>A practical catalogue for agentic engineering.</em></p>
+  <p><sub>Some GitHub clients may show animated SVG artwork as a still image. All essential information is also available in the text below.</sub></p>
+
   <p>
     <a href="SKILL_INDEX.md"><img src="https://img.shields.io/badge/364-DIRECT%20SKILLS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=bookstack&logoColor=286B9E" alt="364 direct skills"></a>
     <a href="UPSTREAM_SOURCES.md"><img src="https://img.shields.io/badge/43-PINNED%20SOURCES-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="43 pinned upstream repositories"></a>
