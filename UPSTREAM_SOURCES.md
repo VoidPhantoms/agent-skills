@@ -1,6 +1,6 @@
 # Pinned Upstream Source Collections
 
-This repository pins the upstream repositories listed below as Git submodules. Each submodule is pinned to the exact upstream commit shown here. This keeps the original project structure, skill files, references, templates, scripts, assets, and supporting documentation available without flattening or rewriting the upstream repository.
+This repository pins **43 upstream repositories** as Git submodules. The list below records the exact upstream revisions. Each submodule is pinned to the exact upstream commit shown here. This keeps the original project structure, skill files, references, templates, scripts, assets, and supporting documentation available without flattening or rewriting the upstream repository.
 
 | Upstream | Discovered skill files | License status observed | Pinned commit | Submodule path |
 |---|---:|---|---|---|
@@ -28,8 +28,6 @@ This repository pins the upstream repositories listed below as Git submodules. E
 | [`browserbase/stagehand`](https://github.com/browserbase/stagehand) | 2 | MIT | `1674d6c61a8fff789d112a503814150012a1437f` | `sources/browserbase--stagehand` |
 | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | 7 | MIT | `68dd14f0b5203a086dac0f50acee6b3322e4bd7f` | `sources/browser-use--browser-use` |
 | [`agentskills/agentskills`](https://github.com/agentskills/agentskills) | 0 | Apache-2.0 for code; CC BY 4.0 for docs | `83021e2be457a9b6679148719c1f6074f0ad975e` | `sources/agentskills--agentskills` |
-
-
 | `google-gemini/gemini-skills` | 6 | Apache-2.0 | `f4f25e3c8b55af599231b0a00f97dfd56d031cb2` | `sources/google-gemini--gemini-skills` |
 | `google-gemini/demolab` | 4 | Apache-2.0 | `5fea8df7114d443f147665f2c9917889361c1444` | `sources/google-gemini--demolab` |
 | `google-labs-code/jules-skills` | 2 | Apache-2.0 | `7a76d3bfcf4258ee437d65b5d12e54b51c395de5` | `sources/google-labs-code--jules-skills` |
@@ -41,8 +39,6 @@ This repository pins the upstream repositories listed below as Git submodules. E
 | `microsoft/postgres-skills` | 4 | MIT; includes repo helper/maintenance skill | `b10cde4de34568635468280fe3ac6ce4ba9f50e2` | `sources/microsoft--postgres-skills` |
 | `vercel-labs/skills` | 5 | MIT; includes two automation workflow copies | `cf40f6eb937e8ec9212250622e95d59b276f6802` | `sources/vercel-labs--skills` |
 | `vercel-labs/design-systems-to-agent-skills` | 1 | MIT; example skill only | `0e541bc7a8eb8e86e6b1c93fac7cf21588d487da` | `sources/vercel-labs--design-systems-to-agent-skills` |
-
-
 | `google-gemini/gemini-cli` | 25 | Apache-2.0 | `65067659da4db7a7f354379b7aa118b3cf2b749a` | `sources/google-gemini--gemini-cli` |
 | `google/adk-python` | 21 | Apache-2.0 | `229e79b64a74cfabbec5672c37380e4289f97979` | `sources/google--adk-python` |
 | `microsoft/playwright` | 12 | Apache-2.0 | `2f0ecd695e14ee0ea228030fe382326150d27805` | `sources/microsoft--playwright` |
