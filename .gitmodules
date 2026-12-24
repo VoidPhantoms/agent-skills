@@ -93,3 +93,47 @@
 [submodule "sources/agentskills--agentskills"]
 	path = sources/agentskills--agentskills
 	url = https://github.com/agentskills/agentskills.git
+
+[submodule "sources/google-gemini--gemini-skills"]
+	path = sources/google-gemini--gemini-skills
+	url = https://github.com/google-gemini/gemini-skills.git
+
+[submodule "sources/google-gemini--demolab"]
+	path = sources/google-gemini--demolab
+	url = https://github.com/google-gemini/demolab.git
+
+[submodule "sources/google-labs-code--jules-skills"]
+	path = sources/google-labs-code--jules-skills
+	url = https://github.com/google-labs-code/jules-skills.git
+
+[submodule "sources/anthropics--claude-plugins-official"]
+	path = sources/anthropics--claude-plugins-official
+	url = https://github.com/anthropics/claude-plugins-official.git
+
+[submodule "sources/OWASP--secure-agent-playbook"]
+	path = sources/OWASP--secure-agent-playbook
+	url = https://github.com/OWASP/secure-agent-playbook.git
+
+[submodule "sources/microsoft--win-dev-skills"]
+	path = sources/microsoft--win-dev-skills
+	url = https://github.com/microsoft/win-dev-skills.git
+
+[submodule "sources/microsoft--waza"]
+	path = sources/microsoft--waza
+	url = https://github.com/microsoft/waza.git
+
+[submodule "sources/microsoft--typescript-skills"]
+	path = sources/microsoft--typescript-skills
+	url = https://github.com/microsoft/typescript-skills.git
+
+[submodule "sources/microsoft--postgres-skills"]
+	path = sources/microsoft--postgres-skills
+	url = https://github.com/microsoft/postgres-skills.git
+
+[submodule "sources/vercel-labs--skills"]
+	path = sources/vercel-labs--skills
+	url = https://github.com/vercel-labs/skills.git
+
+[submodule "sources/vercel-labs--design-systems-to-agent-skills"]
+	path = sources/vercel-labs--design-systems-to-agent-skills
+	url = https://github.com/vercel-labs/design-systems-to-agent-skills.git
