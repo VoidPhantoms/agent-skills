@@ -4,10 +4,11 @@ A curated, source-attributed library of AI-agent skills, engineering workflows, 
 
 ## What is inside
 
-<badge-placeholder></badge-placeholder>
-- **159 directly mirrored skills** in `skills/`, each with `SKILL.md` and source provenance.
+- **192 directly mirrored skills** in `skills/`, each with `SKILL.md` and source provenance.
 - **24 pinned upstream repositories** under `sources/`, preserving their complete upstream trees and original project structure when cloned recursively.
 - **More than 2,100 upstream skill-document entries discovered** across the pinned source snapshots. This is a raw source count, not a unique or blanket-licensed count; sources overlap and some plugin collections have per-folder licensing.
+
+New additions include Gemini API and creative-agent skills, Anthropic plugin development and security workflows, GitHub agent supply-chain and quality skills, Microsoft Waza evaluations, TypeScript and PostgreSQL engineering, and Vercel skill discovery. The detailed additions are listed in the [Direct Skill Index](SKILL_INDEX.md) and their exact upstream revisions are recorded in each `SOURCE.md`.
 
 Start with the [Collection Index](COLLECTION_INDEX.md), [Direct Skill Index](SKILL_INDEX.md), or [Upstream Source Register](UPSTREAM_SOURCES.md).
 
@@ -58,4 +59,4 @@ There is **no single license covering the entire library**. Direct imports prese
 - Companion references, templates, and scripts are retained inside the pinned source submodules; they are not all duplicated into the top-level `skills/` directory.
 - Review the upstream revision and license before copying or distributing individual files.
 
-Snapshot updated: **2026-12-24**.
+Snapshot updated: **2026-12-24**. The direct `skills/` directory contains 192 skill definitions, each with a provenance note. Some companion references, assets, and scripts remain in their upstream repositories; direct imports do not imply a complete mirror of every upstream repository.
