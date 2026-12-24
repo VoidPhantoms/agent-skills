@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="560" viewBox="0 0 1800 560" role="img" aria-labelledby="title desc">
+  <title id="title">VoidPhantoms — Agentic Skills Library</title>
+  <desc id="desc">A white, finely textured technical canvas with a blue agent-network diamond and the words Agentic Skills Library.</desc>
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF4FC"/>
+      <stop offset=".56" stop-color="#F8FBFE"/>
+      <stop offset="1" stop-color="#E6F2FA"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173B64"/>
+      <stop offset=".55" stop-color="#236FAF"/>
+      <stop offset="1" stop-color="#55B9D0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C6DDEE" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#438EC4" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#C6DDEE" stop-opacity=".12"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#DCE9F3" stroke-width="1"/>
+    </pattern>
+    <pattern id="microdots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r=".7" fill="#5D91B6" opacity=".22"/>
+    </pattern>
+    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13" result="blur"/>
+      <feOffset dy="8" result="offset"/>
+      <feColorMatrix in="offset" type="matrix" values="0 0 0 0 .10 0 0 0 0 .28 0 0 0 0 .43 0 0 0 .17 0" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="17" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .055"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1800" height="560" fill="#FFFFFF"/>
+  <rect width="1800" height="560" fill="url(#grid)" opacity=".55"/>
+  <rect width="1800" height="560" fill="url(#microdots)" opacity=".22"/>
+  <path d="M0 430C260 350 395 520 650 430S1060 320 1260 420s340 120 540 20V560H0Z" fill="url(#ice)" opacity=".72"/>
+  <path d="M0 92C250 20 430 140 660 92S1050 36 1290 112s340 60 510-14" fill="none" stroke="#D8EAF7" stroke-width="2"/>
+  <path d="M0 470C280 390 420 530 670 460s400-110 620-16 330 83 510 24" fill="none" stroke="#E0EDF6" stroke-width="2"/>
+  <g fill="none" stroke="#B9D5EA" stroke-width="1.6" opacity=".55">
+    <path d="M980 280H1120L1180 220H1335L1410 295H1568L1640 225H1800"/>
+    <path d="M980 280H1120L1180 340H1335L1410 265H1568L1640 335H1800"/>
+    <path d="M980 280H1070L1120 166H1245L1300 115H1450"/>
+    <path d="M980 280H1070L1120 394H1245L1300 445H1450"/>
+    <path d="M980 280H1100L1185 85H1370L1450 165H1630"/>
+    <path d="M980 280H1100L1185 475H1370L1450 395H1630"/>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="2.5">
+    <path d="M990 280H1170L1255 195H1410L1495 280H1800"/>
+    <path d="M990 280H1170L1255 365H1410L1495 280H1800"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#8CB9D9" stroke-width="2">
+    <circle cx="1170" cy="280" r="8"/><circle cx="1255" cy="195" r="6"/><circle cx="1255" cy="365" r="6"/>
+    <circle cx="1410" cy="195" r="7"/><circle cx="1410" cy="365" r="7"/><circle cx="1495" cy="280" r="9"/>
+    <circle cx="1640" cy="225" r="5"/><circle cx="1640" cy="335" r="5"/>
+  </g>
+  <g transform="translate(1310 280)" filter="url(#softShadow)">
+    <circle r="174" fill="#F6FAFD" stroke="#D6E7F3" stroke-width="2"/>
+    <circle r="145" fill="none" stroke="#B6D4E9" stroke-width="1.6" stroke-dasharray="4 11"/>
+    <circle r="116" fill="none" stroke="#D0E3F1" stroke-width="2"/>
+    <path d="M0-126 126 0 0 126-126 0Z" fill="#E7F2F9" stroke="#9ABDD8" stroke-width="2"/>
+    <path d="M0-94 94 0 0 94-94 0Z" fill="url(#core)" stroke="#FFFFFF" stroke-width="5"/>
+    <path d="M0-53 53 0 0 53-53 0Z" fill="#FFFFFF" opacity=".96"/>
+    <circle r="11" fill="#4CB6D0"/>
+  </g>
+  <g fill="#2D7EBA">
+    <circle cx="1310" cy="106" r="6"/><circle cx="1310" cy="454" r="6"/>
+    <circle cx="1136" cy="280" r="6"/><circle cx="1484" cy="280" r="6"/>
+    <circle cx="1187" cy="157" r="5"/><circle cx="1433" cy="403" r="5"/>
+  </g>
+  <g fill="#9ACDE3" opacity=".82">
+    <circle cx="1060" cy="148" r="4"/><circle cx="1097" cy="424" r="3"/><circle cx="1548" cy="138" r="4"/>
+    <circle cx="1574" cy="428" r="3"/><circle cx="1704" cy="280" r="4"/><circle cx="1008" cy="280" r="4"/>
+  </g>
+
+  <g transform="translate(108 0)">
+    <rect x="0" y="112" width="46" height="4" rx="2" fill="#2D79B8"/>
+    <text x="60" y="120" fill="#55728B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="3.4">VOIDPHANTOMS  /  OPEN KNOWLEDGE SYSTEM</text>
+    <text x="0" y="228" fill="#153B60" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="750" letter-spacing="-2.7">Agentic Skills</text>
+    <text x="0" y="302" fill="#2B73AA" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="750" letter-spacing="-2.7">Library</text>
+    <text x="2" y="354" fill="#5E7488" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing=".15">Practical agent skills. Verified sources.</text>
+    <text x="2" y="389" fill="#5E7488" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing=".15">Better engineering workflows.</text>
+    <g transform="translate(0 438)" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1">
+      <rect x="0" y="0" width="188" height="42" rx="21" fill="#EFF6FB" stroke="#D5E5F1"/>
+      <text x="94" y="27" text-anchor="middle" fill="#285D87">364 SKILLS</text>
+      <rect x="202" y="0" width="210" height="42" rx="21" fill="#EFF6FB" stroke="#D5E5F1"/>
+      <text x="307" y="27" text-anchor="middle" fill="#285D87">43 UPSTREAM REPOS</text>
+      <rect x="426" y="0" width="174" height="42" rx="21" fill="#EFF6FB" stroke="#D5E5F1"/>
+      <text x="513" y="27" text-anchor="middle" fill="#285D87">12 PUBLISHERS</text>
+    </g>
+  </g>
+  <rect width="1800" height="560" filter="url(#grain)" opacity=".18"/>
+  <rect x="1" y="1" width="1798" height="558" rx="18" fill="none" stroke="#DCE8F1" stroke-width="2"/>
+</svg>
