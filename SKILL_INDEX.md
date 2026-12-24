@@ -1,10 +1,10 @@
 # Skill Index
 
-This file lists the **192 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **271 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
 
 ---
 
-**192 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
+**271 skills** across the expanded direct-import collections. Open a skill's `SKILL.md` for its instructions and `SOURCE.md` for attribution, pinned upstream revision, and license information.
 
 ## Anthropic (18)
 
@@ -239,3 +239,114 @@ This file lists the **192 skill folders copied directly into `skills/`**. It is 
 ## Vercel Skills CLI (1)
 
 - [`vercel-find-skills`](skills/vercel-find-skills/SKILL.md)
+
+
+## Anthropic — additional plugin, security, MCP and tooling skills (17)
+
+- [`anthropic-claude-md-improver`](skills/anthropic-claude-md-improver/SKILL.md)
+- [`anthropic-claude-security`](skills/anthropic-claude-security/SKILL.md)
+- [`anthropic-claude-security-attack-surface`](skills/anthropic-claude-security-attack-surface/SKILL.md)
+- [`anthropic-claude-security-ci-review`](skills/anthropic-claude-security-ci-review/SKILL.md)
+- [`anthropic-claude-security-hosted`](skills/anthropic-claude-security-hosted/SKILL.md)
+- [`anthropic-claude-security-install-cli`](skills/anthropic-claude-security-install-cli/SKILL.md)
+- [`anthropic-claude-security-threat-model`](skills/anthropic-claude-security-threat-model/SKILL.md)
+- [`anthropic-hookify-writing-rules`](skills/anthropic-hookify-writing-rules/SKILL.md)
+- [`anthropic-mcp-build-app`](skills/anthropic-mcp-build-app/SKILL.md)
+- [`anthropic-mcp-build-mcpb`](skills/anthropic-mcp-build-mcpb/SKILL.md)
+- [`anthropic-mcp-build-server`](skills/anthropic-mcp-build-server/SKILL.md)
+- [`anthropic-playground`](skills/anthropic-playground/SKILL.md)
+- [`anthropic-plugin-agent-development`](skills/anthropic-plugin-agent-development/SKILL.md)
+- [`anthropic-plugin-hook-development`](skills/anthropic-plugin-hook-development/SKILL.md)
+- [`anthropic-plugin-mcp-integration`](skills/anthropic-plugin-mcp-integration/SKILL.md)
+- [`anthropic-plugin-settings`](skills/anthropic-plugin-settings/SKILL.md)
+- [`anthropic-plugin-skill-development`](skills/anthropic-plugin-skill-development/SKILL.md)
+
+## GitHub Copilot — additional planning, debugging, verification and quality skills (11)
+
+- [`github-agentic-eval`](skills/github-agentic-eval/SKILL.md)
+- [`github-anti-ui-slop`](skills/github-anti-ui-slop/SKILL.md)
+- [`github-breakdown-feature-prd`](skills/github-breakdown-feature-prd/SKILL.md)
+- [`github-bug-receipt`](skills/github-bug-receipt/SKILL.md)
+- [`github-codeql`](skills/github-codeql/SKILL.md)
+- [`github-diagnose`](skills/github-diagnose/SKILL.md)
+- [`github-doublecheck`](skills/github-doublecheck/SKILL.md)
+- [`github-first-ask`](skills/github-first-ask/SKILL.md)
+- [`github-ponder`](skills/github-ponder/SKILL.md)
+- [`github-prd`](skills/github-prd/SKILL.md)
+- [`github-refactor-plan`](skills/github-refactor-plan/SKILL.md)
+
+## Google Gemini API — namespaced source imports (6)
+
+- [`google-gemini-api-cli`](skills/google-gemini-api-cli/SKILL.md)
+- [`google-gemini-api-dev`](skills/google-gemini-api-dev/SKILL.md)
+- [`google-gemini-embeddings-rag`](skills/google-gemini-embeddings-rag/SKILL.md)
+- [`google-gemini-live-api-dev`](skills/google-gemini-live-api-dev/SKILL.md)
+- [`google-gemini-omni-flash-api`](skills/google-gemini-omni-flash-api/SKILL.md)
+- [`google-genie-4-live-world`](skills/google-genie-4-live-world/SKILL.md)
+
+## Google Gemini DemoLab — research and creative engineering (4)
+
+- [`google-demolab-deep-research`](skills/google-demolab-deep-research/SKILL.md)
+- [`google-demolab-gemini-frontend-design`](skills/google-demolab-gemini-frontend-design/SKILL.md)
+- [`google-demolab-nano-banana-parallax`](skills/google-demolab-nano-banana-parallax/SKILL.md)
+- [`google-demolab-research-visuals`](skills/google-demolab-research-visuals/SKILL.md)
+
+## Google Jules — issue automation and action verification (2)
+
+- [`google-jules-automate-github-issues`](skills/google-jules-automate-github-issues/SKILL.md)
+- [`google-jules-local-action-verification`](skills/google-jules-local-action-verification/SKILL.md)
+
+## Microsoft — Waza collaboration, quality and security workflows (9)
+
+- [`microsoft-agent-collaboration`](skills/microsoft-agent-collaboration/SKILL.md)
+- [`microsoft-code-explainer`](skills/microsoft-code-explainer/SKILL.md)
+- [`microsoft-error-recovery`](skills/microsoft-error-recovery/SKILL.md)
+- [`microsoft-git-workflow`](skills/microsoft-git-workflow/SKILL.md)
+- [`microsoft-iterative-retrieval`](skills/microsoft-iterative-retrieval/SKILL.md)
+- [`microsoft-reviewer-protocol`](skills/microsoft-reviewer-protocol/SKILL.md)
+- [`microsoft-secret-handling`](skills/microsoft-secret-handling/SKILL.md)
+- [`microsoft-waza-interactive`](skills/microsoft-waza-interactive/SKILL.md)
+- [`microsoft-waza-runner`](skills/microsoft-waza-runner/SKILL.md)
+
+## Microsoft WinDbg — diagnostics and reverse-debugging workflows (11)
+
+- [`microsoft-windbg-diagnostic-method`](skills/microsoft-windbg-diagnostic-method/SKILL.md)
+- [`microsoft-windbg-kernel-bugcheck-triage`](skills/microsoft-windbg-kernel-bugcheck-triage/SKILL.md)
+- [`microsoft-windbg-kernel-irp-lifecycle-triage`](skills/microsoft-windbg-kernel-irp-lifecycle-triage/SKILL.md)
+- [`microsoft-windbg-kernel-lock-deadlock-triage`](skills/microsoft-windbg-kernel-lock-deadlock-triage/SKILL.md)
+- [`microsoft-windbg-kernel-verifier-triage`](skills/microsoft-windbg-kernel-verifier-triage/SKILL.md)
+- [`microsoft-windbg-user-exception-triage`](skills/microsoft-windbg-user-exception-triage/SKILL.md)
+- [`microsoft-windbg-user-heap-corruption-investigation`](skills/microsoft-windbg-user-heap-corruption-investigation/SKILL.md)
+- [`microsoft-windbg-user-mutex-held-across-co-await`](skills/microsoft-windbg-user-mutex-held-across-co-await/SKILL.md)
+- [`microsoft-windbg-user-ttd-reverse-debugging-triage`](skills/microsoft-windbg-user-ttd-reverse-debugging-triage/SKILL.md)
+- [`microsoft-windbg-user-virtual-memory-exhaustion`](skills/microsoft-windbg-user-virtual-memory-exhaustion/SKILL.md)
+- [`microsoft-windbg-user-wait-chain-analysis`](skills/microsoft-windbg-user-wait-chain-analysis/SKILL.md)
+
+## Microsoft PostgreSQL — graph workflows (1)
+
+- [`microsoft-pg-graph`](skills/microsoft-pg-graph/SKILL.md)
+
+## OWASP Secure Agent Playbook — defensive security engineering (18)
+
+- [`owasp-agent-security-audit`](skills/owasp-agent-security-audit/SKILL.md)
+- [`owasp-agentic-ai-risk-assess`](skills/owasp-agentic-ai-risk-assess/SKILL.md)
+- [`owasp-ai-security-verification`](skills/owasp-ai-security-verification/SKILL.md)
+- [`owasp-api-security-review`](skills/owasp-api-security-review/SKILL.md)
+- [`owasp-code-review-security`](skills/owasp-code-review-security/SKILL.md)
+- [`owasp-iac-security-review`](skills/owasp-iac-security-review/SKILL.md)
+- [`owasp-llm-risk-assess`](skills/owasp-llm-risk-assess/SKILL.md)
+- [`owasp-mcp-server-review`](skills/owasp-mcp-server-review/SKILL.md)
+- [`owasp-mobile-code-review`](skills/owasp-mobile-code-review/SKILL.md)
+- [`owasp-multi-agentic-threat-model`](skills/owasp-multi-agentic-threat-model/SKILL.md)
+- [`owasp-prd-securability-enhancement`](skills/owasp-prd-securability-enhancement/SKILL.md)
+- [`owasp-prompt-injection-test`](skills/owasp-prompt-injection-test/SKILL.md)
+- [`owasp-sca-audit`](skills/owasp-sca-audit/SKILL.md)
+- [`owasp-secrets-scan`](skills/owasp-secrets-scan/SKILL.md)
+- [`owasp-securability-engineering`](skills/owasp-securability-engineering/SKILL.md)
+- [`owasp-securability-engineering-review`](skills/owasp-securability-engineering-review/SKILL.md)
+- [`owasp-security-guidance`](skills/owasp-security-guidance/SKILL.md)
+- [`owasp-web-security-review`](skills/owasp-web-security-review/SKILL.md)
+
+## Index validation
+
+The top-level `skills/` directory currently contains **271 unique skill folders**. Each folder has a `SKILL.md` and a source-attribution `SOURCE.md`. The complete upstream repositories and their companion documents, scripts, examples, tests, and reference assets are separately pinned under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
