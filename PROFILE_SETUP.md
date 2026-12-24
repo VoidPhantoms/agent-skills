@@ -1,22 +1,29 @@
-# Activate the VoidPhantoms GitHub Profile
+# VoidPhantoms GitHub Profile
 
-The profile design is prepared in [PROFILE_README.md](PROFILE_README.md), with matching artwork in [assets/voidphantoms-agentic-banner.svg](assets/voidphantoms-agentic-banner.svg) and [assets/voidphantoms-avatar.svg](assets/voidphantoms-avatar.svg).
+The special profile repository **VoidPhantoms/VoidPhantoms** is already present, public and populated with the current profile README.
 
-## Why one manual step is still needed
+Live profile repository: https://github.com/VoidPhantoms/VoidPhantoms
 
-GitHub displays a profile README only when a **public repository has exactly the same name as the account username**. The connected GitHub tools used for this update can edit repository files, but they do not expose the action to create a repository or change account-level profile settings. The account is `VoidPhantoms`; the matching `VoidPhantoms/VoidPhantoms` repository was not present when checked on 24 December 2026.
+## What is already active
 
-## Set up the profile README
+- The repository name matches the GitHub account username: VoidPhantoms.
+- The root README.md contains the coordinated profile design.
+- The header uses the animated profile artwork hosted in this library.
+- The lower workflow graphic uses the shared animated engineering diagram.
+- The profile README draft in this repository is synchronized with the live profile README.
 
-1. Open [GitHub's new repository page](https://github.com/new).
-2. Create a repository named exactly **`VoidPhantoms`**.
-3. Set its visibility to **Public**. You may initialize it with a README, or create it empty.
-4. Open this library's [`PROFILE_README.md`](PROFILE_README.md), copy its complete contents, and place them in the root `README.md` of the new profile repository.
-5. Save the file. GitHub should then display it on the `VoidPhantoms` profile.
+No repository creation or README-copy step is needed.
 
-The banner uses an absolute image URL to this repository, so it will continue to render from the profile repository.
+## Updating the profile later
 
-## Matching profile details
+1. Open the [profile repository](https://github.com/VoidPhantoms/VoidPhantoms).
+2. Open README.md in the repository root.
+3. Edit the Markdown while preserving the absolute image links to the Agent Skills Library.
+4. Preview the rendered README before committing.
+
+The matching draft is [PROFILE_README.md](PROFILE_README.md). If the live profile README is changed manually, update the draft too so both versions remain aligned.
+
+## Profile details you can optionally set
 
 Suggested bio:
 
@@ -24,14 +31,14 @@ Suggested bio:
 
 Suggested website:
 
-`https://github.com/VoidPhantoms/agent-skills`
+https://github.com/VoidPhantoms/agent-skills
 
 Suggested pinned repository:
 
-1. **[VoidPhantoms/agent-skills](https://github.com/VoidPhantoms/agent-skills)** — pin this first so the Agentic Skills Library is the first project visitors see.
+- **[VoidPhantoms/agent-skills](https://github.com/VoidPhantoms/agent-skills)** — feature the Agentic Skills Library near the top of the profile.
 
-The square [avatar artwork](assets/voidphantoms-avatar.svg) matches the banner. GitHub account images and profile settings must be changed manually in [Profile settings](https://github.com/settings/profile).
+The profile banner and [square avatar artwork](assets/voidphantoms-avatar.svg) share the same visual language. Account avatar, bio, location and website settings are account-level profile controls and must be changed manually in [GitHub Profile Settings](https://github.com/settings/profile).
 
-## White background note
+## Appearance note
 
-The banner artwork and README visual system use a white canvas, glacier-blue details, deep-navy typography, and restrained technical texture. GitHub controls the outer page background according to each visitor's appearance preference, so a README cannot force every visitor's GitHub interface into light mode. The content itself is designed to look coherent on GitHub's white/light surface.
+The README artwork uses a white canvas, Atlantic-blue geometry, deep-navy typography and restrained cyan motion. GitHub controls the outer page background according to each visitor's appearance preference, so README content cannot force the whole GitHub interface into light mode.
