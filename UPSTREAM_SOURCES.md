@@ -29,6 +29,19 @@ This repository pins the upstream repositories listed below as Git submodules. E
 | [`browser-use/browser-use`](https://github.com/browser-use/browser-use) | 7 | MIT | `68dd14f0b5203a086dac0f50acee6b3322e4bd7f` | `sources/browser-use--browser-use` |
 | [`agentskills/agentskills`](https://github.com/agentskills/agentskills) | 0 | Apache-2.0 for code; CC BY 4.0 for docs | `83021e2be457a9b6679148719c1f6074f0ad975e` | `sources/agentskills--agentskills` |
 
+
+| `google-gemini/gemini-skills` | 6 | Apache-2.0 | `f4f25e3c8b55af599231b0a00f97dfd56d031cb2` | `sources/google-gemini--gemini-skills` |
+| `google-gemini/demolab` | 4 | Apache-2.0 | `5fea8df7114d443f147665f2c9917889361c1444` | `sources/google-gemini--demolab` |
+| `google-labs-code/jules-skills` | 2 | Apache-2.0 | `7a76d3bfcf4258ee437d65b5d12e54b51c395de5` | `sources/google-labs-code--jules-skills` |
+| `anthropics/claude-plugins-official` | 62 | Apache-2.0 | `c9308d8f85c0dd11919e9c9620743e5246980241` | `sources/anthropics--claude-plugins-official` |
+| `OWASP/secure-agent-playbook` | 18 | CC BY 4.0 | `65d4efd2cd0b081d52101e9708792b944e4ddebb` | `sources/OWASP--secure-agent-playbook` |
+| `microsoft/win-dev-skills` | 11 | MIT | `36b01adac2bb2b552d84261730c1420a04ec2a78` | `sources/microsoft--win-dev-skills` |
+| `microsoft/waza` | 39 | MIT; includes test fixtures and internal samples in raw count | `809c22c6ee3d292eb1b947cfc254287c5a7886ad` | `sources/microsoft--waza` |
+| `microsoft/typescript-skills` | 6 | MIT | `35428d815ecb88e60da545d15167c03a9a84d2fd` | `sources/microsoft--typescript-skills` |
+| `microsoft/postgres-skills` | 4 | MIT; includes repo helper/maintenance skill | `b10cde4de34568635468280fe3ac6ce4ba9f50e2` | `sources/microsoft--postgres-skills` |
+| `vercel-labs/skills` | 5 | MIT; includes two automation workflow copies | `cf40f6eb937e8ec9212250622e95d59b276f6802` | `sources/vercel-labs--skills` |
+| `vercel-labs/design-systems-to-agent-skills` | 1 | MIT; example skill only | `0e541bc7a8eb8e86e6b1c93fac7cf21588d487da` | `sources/vercel-labs--design-systems-to-agent-skills` |
+
 ## Download every pinned source locally
 
 Clone the library and all submodules:
@@ -64,6 +77,6 @@ A submodule is a pointer to the upstream repository at a specific commit; it doe
 
 ## Safety and scope
 
-These source repositories include development workflows, coding guidance, design, accessibility, privacy, security engineering, QA, testing, and multi-agent methods. Treat imported instructions as third-party content: review before executing commands or scripts. This library does not execute code during import.
+These **35 pinned source repositories** include development workflows, coding guidance, design, accessibility, privacy, security engineering, QA, testing, and multi-agent methods. Treat imported instructions as third-party content: review before executing commands or scripts. This library does not execute code during import.
 
 Snapshot date: 2026-12-24.
