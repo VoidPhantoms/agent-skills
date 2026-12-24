@@ -1,57 +1,61 @@
 # VoidPhantoms — Agent Skills Library
 
-A curated library of reusable `SKILL.md` instructions for AI coding and creative agents.
+A curated, source-attributed library of AI-agent skills, engineering workflows, design systems, testing methods, and technical references.
 
-## Collection
+## What is inside
 
 <badge-placeholder></badge-placeholder>
-**159 imported skills** from five source collections with identifiable reuse licenses:
+- **159 directly mirrored skills** in `skills/`, each with `SKILL.md` and source provenance.
+- **24 pinned upstream repositories** under `sources/`, preserving their complete upstream trees and original project structure when cloned recursively.
+- **More than 2,100 upstream skill-document entries discovered** across the pinned source snapshots. This is a raw source count, not a unique or blanket-licensed count; sources overlap and some plugin collections have per-folder licensing.
 
-| Source | Skills | Focus |
-|---|---:|---|
-| Anthropic | 18 | Creative workflows, frontend design, documentation, MCP, testing |
-| Supabase | 2 | Supabase and PostgreSQL |
-| Google Labs Stitch | 16 | UI/UX, design systems, design-to-code, React |
-| Expo | 25 | React Native, mobile UI, EAS, app delivery |
-| Trail of Bits | 98 | Defensive security, code review, static analysis, testing |
-| **Total** | **159** | |
+Start with the [Collection Index](COLLECTION_INDEX.md), [Direct Skill Index](SKILL_INDEX.md), or [Upstream Source Register](UPSTREAM_SOURCES.md).
 
-Browse the full [Skill Index](SKILL_INDEX.md), [Installation Guide](INSTALLATION.md), or [Sources and Licensing](SOURCES.md).
+## Download the complete source library
 
-## Layout
+A normal GitHub ZIP download does not expand submodules. To download all 24 pinned source repositories along with this library, use:
 
-- `skills/<skill-name>/SKILL.md` — skill instructions.
-- `skills/<skill-name>/SOURCE.md` — upstream file, pinned commit, and license.
-- `LICENSES/` — source-level notices; per-skill notices stay with their skill.
-- `SKILL_INDEX.md` — list of all 159 imported skills.
-- `SOURCES.md` — provenance, licenses, and exclusions.
-- `SECURITY_POLICY.md` — safe review and maintenance rules.
+```bash
+git clone --recurse-submodules https://github.com/VoidPhantoms/agent-skills.git
+```
 
-## Install with a compatible agent
+If you already cloned the repository:
 
-Install a single skill:
+```bash
+git submodule update --init --recursive
+```
+
+## Install a directly mirrored skill
+
+With a compatible Agent Skills CLI:
 
 ```bash
 npx skills@latest add VoidPhantoms/agent-skills --skill <skill-name>
 ```
 
-Install the complete collection:
+Use an exact folder name from [SKILL_INDEX.md](SKILL_INDEX.md). Source collections in `sources/` are submodules; install directly from their upstream repositories or copy a selected complete skill folder into your agent's skill directory.
 
-```bash
-npx skills@latest add VoidPhantoms/agent-skills --skill '*'
-```
+## Collection categories
 
-Use the exact folder name from [SKILL_INDEX.md](SKILL_INDEX.md). Review the CLI's current documentation for agent support and options.
+- **Plan before building:** specifications, architecture, project breakdown, implementation plans, design decisions, and research.
+- **Multi-agent development:** parallel reviewers, task delegation, agent coordination, and workflow automation.
+- **Application engineering:** web, Android, iOS, React Native, backend, databases, APIs, cloud, and AI agents.
+- **UI/UX and interaction:** design systems, accessibility, responsive layouts, and mobile interaction patterns.
+- **Privacy and protection:** authentication, authorization, secrets handling, encryption review, threat modelling, secure configuration, and audit practices.
+- **Testing and debugging:** unit, integration, browser, mobile, performance, regression, accessibility, and evaluation workflows.
+- **Codebase analysis:** architecture discovery, migration, maintenance, fault diagnosis, and defensive reverse-engineering references.
 
-## Using with ChatGPT
+See [COLLECTION_INDEX.md](COLLECTION_INDEX.md) for which repositories cover each area.
 
-A GitHub repository does not automatically install arbitrary skills into ChatGPT's underlying model. To use a skill in a ChatGPT conversation, provide the relevant `SKILL.md` as reference material or add it to a ChatGPT Project where file references are supported. This gives the task access to the instructions; it does not modify the model itself.
+## Licensing
 
-## Important notes
+There is **no single license covering the entire library**. Direct imports preserve their source notices and attribution. Pinned source repositories remain subject to their own upstream and per-folder licenses. See [SOURCES.md](SOURCES.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md).
 
-- This is a curated snapshot, **not every skill published on the internet**. It includes all eligible `SKILL.md` entries found in the five source repositories listed in [SOURCES.md](SOURCES.md) at the pinned revisions.
-- The initial import includes skill definitions and legal/provenance notices, not every companion asset or script. Refer to each `SOURCE.md` for the complete upstream package.
-- Treat third-party skills as untrusted instructions. Read their contents and any commands they recommend before allowing an agent to run them. No imported script was executed during this import.
-- The repository contains multiple licenses. Do not remove license notices or assume one license covers the entire collection.
+## Safety and quality
 
-Snapshot date: **2026-12-24**.
+- Third-party skills are instructions, not security boundaries. Inspect their scripts, dependencies, network actions, and file operations before execution.
+- No imported script was executed as part of this repository update.
+- Companion references, templates, and scripts are retained inside the pinned source submodules; they are not all duplicated into the top-level `skills/` directory.
+- Review the upstream revision and license before copying or distributing individual files.
+
+Snapshot updated: **2026-12-24**.

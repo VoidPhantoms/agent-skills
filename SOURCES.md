@@ -1,38 +1,30 @@
-# Sources, Licenses, and Attribution
+# Source and License Register
 
-This repository contains a curated snapshot of **159** upstream skill definitions. Each imported skill has a `SOURCE.md` file with its exact upstream file URL and pinned revision. Upstream `SKILL.md` bodies were retained; eight Google Stitch namespace-style names were normalized to Agent Skills-compatible names while leaving their instructional bodies unchanged.
+## Directly mirrored skills
 
-## Imported collections
+The following five collections supplied the 159 skill definitions currently copied into the root `skills/` directory:
 
-| Collection | Upstream repository | Skills | License identified in imported snapshot | Pinned upstream commit |
-|---|---|---:|---|---|
-| Anthropic | https://github.com/anthropics/skills | 18 | Apache License 2.0 (per-skill LICENSE.txt) | `719bc4d770751e89b8937629f83a2f87bcdef070` |
-| Supabase | https://github.com/supabase/agent-skills | 2 | MIT | `c9be0e931b7930f7d02126d04774d904c381e7d7` |
-| Google Labs Stitch | https://github.com/google-labs-code/stitch-skills | 16 | Apache License 2.0 | `5f0a59a4b58fd4e1eac60b95447bfb8005412902` |
-| Expo | https://github.com/expo/skills | 25 | MIT; Expo Animation has an additional skill-specific MIT notice | `759923e0f388dbdab41d014a47fbf87a74bf6621` |
-| Trail of Bits | https://github.com/trailofbits/skills | 98 | CC BY-SA 4.0 | `c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5` |
-| **Total** | | **159** | Multiple licenses; see notices below | |
+| Collection | Directly mirrored skills | License |
+|---|---:|---|
+| Anthropic | 18 | Apache 2.0, per-skill notices |
+| Supabase | 2 | MIT |
+| Google Labs Stitch | 16 | Apache 2.0 |
+| Expo | 25 | MIT; Expo Animation includes its own notice |
+| Trail of Bits | 98 | CC BY-SA 4.0 |
+| **Total** | **159** | Multiple licenses |
 
-## License notices
+Each mirrored skill has a `SOURCE.md` with its upstream path, pinned source revision, and license attribution. Applicable notices are preserved in the skill folder or `LICENSES/`.
 
-- **Anthropic:** each imported skill carries its original `LICENSE.txt` in that skill folder.
-- **Supabase:** [MIT notice](LICENSES/supabase-MIT.txt).
-- **Google Labs Stitch:** [Apache 2.0 notice](LICENSES/google-stitch-Apache-2.0.txt).
-- **Expo:** [repository MIT notice](LICENSES/expo-MIT.txt), [Expo plugin MIT notice](LICENSES/expo-plugin-MIT.txt), and the [Expo Animation skill-specific notice](skills/expo-animation/LICENSE).
-- **Trail of Bits:** [CC BY-SA 4.0 notice](LICENSES/trailofbits-CC-BY-SA-4.0.txt). Attribution is included in individual `SOURCE.md` files. If adapting and distributing this material, follow the license's ShareAlike terms.
+## Full upstream source repositories
 
-**There is no single license for this whole repository.** Each imported work remains subject to its own upstream license and attribution requirements.
+The much broader source inventory is now pinned under `sources/` as Git submodules. See [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) for exact commits and source-specific license notes.
 
-## Not copied
+A submodule pointer is not a copy of the upstream content and does not transfer its license. Clone with `--recurse-submodules` to retrieve the exact source tree. Review the license of the exact skill/plugin path before copying it into another project.
 
-- https://github.com/vercel-labs/agent-skills — the checked repository snapshot did not expose a repository-level or per-skill license file, so its contents were not copied.
-- https://github.com/remotion-dev/skills — the checked repository snapshot did not expose a repository-level or per-skill license file, so its contents were not copied.
-- Anthropic's `doc-coauthoring` and its generic template were not imported because no per-skill license was present for them in the checked snapshot.
+## Important exclusions
 
-These are deliberate copyright-respecting exclusions, not claims that the upstream projects are unusable.
+- `openai/skills` is marked deprecated upstream; the current source collection is [openai/plugins](https://github.com/openai/plugins) plus [openai/codex](https://github.com/openai/codex).
+- `vercel-labs/agent-skills` and `remotion-dev/skills` were not copied because no repository-wide or per-skill license was identified in the checked snapshots.
+- No unlicensed OpenAI plugin content has been copied into the top-level `skills/` folder. The OpenAI Plugins repository is present as a source-only submodule because it has per-plugin/per-skill licensing and no single repository-level license was found.
 
-## Import limitations
-
-The import mirrors each eligible `SKILL.md`, provenance note, and applicable license notice. It does not mirror all companion scripts, reference documents, images, or templates. Some instructions may point to such files; use the original URL in each `SOURCE.md` to retrieve the complete upstream package.
-
-Snapshot date: **2026-12-24**.
+Snapshot date: 2026-12-24.
