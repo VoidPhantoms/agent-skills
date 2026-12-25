@@ -1,6 +1,6 @@
 # Skill Index
 
-This file lists the **364 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`.
+This file lists the **364 skill folders copied directly into `skills/`**. It is not the complete upstream catalogue. For the larger source collections, see [COLLECTION_INDEX.md](COLLECTION_INDEX.md) and [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The full repositories are pinned as submodules and can be downloaded together with `git clone --recurse-submodules`. See [OFFICIAL_SKILL_PACKS.md](OFFICIAL_SKILL_PACKS.md) for new Microsoft, Promptfoo, Pydantic and Strands skill packs.
 
 ---
 
@@ -486,4 +486,4 @@ The 364 count is the number of direct skill folders under `skills/`. It includes
 
 ## Index verification
 
-This index contains **364 unique skill folders**. Every folder under `skills/` has both `SKILL.md` and `SOURCE.md`. The upstream source projects and additional complete documentation are preserved as 43 pinned Git submodules; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).
+This index contains **364 unique skill folders**. Every folder under `skills/` has both `SKILL.md` and `SOURCE.md`. The upstream source projects and additional complete documentation are preserved as 52 pinned Git submodules; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md) and [UPSTREAM_DOCUMENT_GUIDE.md](UPSTREAM_DOCUMENT_GUIDE.md).

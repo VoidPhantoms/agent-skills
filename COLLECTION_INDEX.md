@@ -1,6 +1,6 @@
 # Collection Index
 
-This index maps skills and source collections to engineering tasks. The root `skills/` directory contains **364 directly mirrored skill folders**, each with a provenance file. Another **43 pinned upstream repositories** are available as Git submodules under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The submodules retain full upstream project trees; not every file is duplicated into the direct `skills/` directory.
+This index maps skills and source collections to engineering tasks. The root `skills/` directory contains **364 directly mirrored skill folders**, each with a provenance file. Another **52 pinned upstream repositories** are available as Git submodules under `sources/`; see [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). The submodules retain full upstream project trees; not every file is duplicated into the direct `skills/` directory.
 
 | Area | Strong starting points in this repository |
 |---|---|
@@ -18,13 +18,28 @@ This index maps skills and source collections to engineering tasks. The root `sk
 | Databases, SQL, migrations, and data access | [PostgreSQL best practices](skills/postgresql-best-practices/SKILL.md), [PostgreSQL graph](skills/microsoft-pg-graph/SKILL.md), [PostgreSQL migration](skills/postgres-migrate-oracle-app/SKILL.md), [Supabase](skills/supabase/SKILL.md), [Supabase PostgreSQL best practices](skills/supabase-postgres-best-practices/SKILL.md) |
 | Gemini-powered media, RAG, and interactive 3D | [Gemini API](skills/google-gemini-api-dev/SKILL.md), [Gemini embeddings and RAG](skills/google-gemini-embeddings-rag/SKILL.md), [Gemini Omni Flash](skills/google-gemini-omni-flash-api/SKILL.md), [Genie live world](skills/google-genie-4-live-world/SKILL.md) |
 
+
+## Additional official agent skill packs and evaluation references
+
+These collections are preserved as pinned Git submodules so their native directory layout, references, scripts, tests, and licenses remain intact. They are not counted in the 364 direct mirrors under skills/.
+
+| Area | Collection and key entry points |
+|---|---|
+| Microsoft Agent Framework | Python and .NET builder skills: https://github.com/microsoft/agent-framework/tree/7e23e3f1c7e8ef2f19169da71cc72cba02974731/skills. Covers agents, harness agents, workflows, evaluation, observability, integrations and hosting. |
+| Promptfoo | Four general-purpose skills for provider setup, eval authoring, red-team setup and red-team execution. Three other upstream skills are Enterprise-specific. See https://github.com/promptfoo/promptfoo/tree/afe98edf1f83fbc4fb270ecec7f2ba0a47b9c463/plugins/promptfoo/skills. |
+| Pydantic AI / Logfire | 22 skills including agent building, Pydantic AI Harness, migrations from major frameworks, Logfire instrumentation and evals. See https://github.com/pydantic/skills/tree/4de843281f5c2799548c39162b248141db03d39d. |
+| Strands Agents | Seven skills covering the main Strands workflow, scaffolding, tools, MCP, migration from LangGraph and review. See https://github.com/strands-agents/harness-sdk/tree/884089d4aed79d3f789d5b1f13cd6fb27e50b79e/.agents/skills. |
+| Agent interoperability | A2A protocol and MCP Registry are preserved as standards/reference sources, not installable skills. |
+| Evaluation and observability standards | Inspect AI and OpenTelemetry GenAI semantic conventions are preserved as technical references, not installable skills. |
+| Browser-agent evaluation | BrowserGym is preserved as a browser interaction benchmark/environment source, not an installable skill. |
+
 ## Direct skill index
 
 Browse all 364 direct imports in [SKILL_INDEX.md](SKILL_INDEX.md). Every skill folder has a companion `SOURCE.md` containing its source repository, original path, pinned commit, license, and completeness note.
 
 ## Full source catalogues and documents
 
-- [Pinned upstream source register](UPSTREAM_SOURCES.md): 43 submodule pointers, commit pins, license notes, and source-tree discovery counts.
+- [Pinned upstream source register](UPSTREAM_SOURCES.md): 52 submodule pointers, commit pins, license notes, and source-tree discovery counts.
 - [Source and license register](SOURCES.md): direct import counts, licenses, exclusions, and safety notes.
 - [Upstream document guide](UPSTREAM_DOCUMENT_GUIDE.md): where to find original READMEs, contributing guides, docs, tests, examples, references, scripts, and full project trees.
 - [Installation guide](INSTALLATION.md): recursive download and installation instructions.

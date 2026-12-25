@@ -1,6 +1,6 @@
 # Pinned Upstream Source Collections
 
-This repository pins **43 upstream repositories** as Git submodules. The list below records the exact upstream revisions. Each submodule is pinned to the exact upstream commit shown here. This keeps the original project structure, skill files, references, templates, scripts, assets, and supporting documentation available without flattening or rewriting the upstream repository.
+This repository pins **52 upstream repositories** as Git submodules. The list below records the exact upstream revisions. Each submodule is pinned to the exact upstream commit shown here. This keeps the original project structure, skill files, references, templates, scripts, assets, and supporting documentation available without flattening or rewriting the upstream repository.
 
 | Upstream | Discovered skill files | License status observed | Pinned commit | Submodule path |
 |---|---:|---|---|---|
@@ -14,7 +14,7 @@ This repository pins **43 upstream repositories** as Git submodules. The list be
 | [`github/gh-aw`](https://github.com/github/gh-aw) | 122 | MIT | `b3ada04618df3eadc2297cb83b9dfd924272c483` | `sources/github--gh-aw` |
 | [`openai/plugins`](https://github.com/openai/plugins) | 571 | No repository-level license found; plugin/skill licenses vary; source-only | `e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3` | `sources/openai--plugins` |
 | [`openai/codex`](https://github.com/openai/codex) | 7 | Apache-2.0 with per-skill notices | `1453cc43c14fbc7d4b63f268d20e086aeac5dc5e` | `sources/openai--codex` |
-| [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python) | 18 | MIT | `46167fb392dda864984e2097f4157a9cef588588` | `sources/openai--openai-agents-python` |
+| [`openai/openai-agents-python`](https://github.com/openai/openai-agents-python) | 18 | MIT | `0cedc81482a9243cc1ba78969a80a49930415419` | `sources/openai--openai-agents-python` |
 | [`openai/openai-cookbook`](https://github.com/openai/openai-cookbook) | 4 | MIT | `180179ab4b07ada2aa385725110cee551f25a8fc` | `sources/openai--openai-cookbook` |
 | [`supabase/agent-skills`](https://github.com/supabase/agent-skills) | 2 | MIT | `c9be0e931b7930f7d02126d04774d904c381e7d7` | `sources/supabase--agent-skills` |
 | [`expo/skills`](https://github.com/expo/skills) | 25 | MIT with Expo Animation skill-specific notice | `759923e0f388dbdab41d014a47fbf87a74bf6621` | `sources/expo--skills` |
@@ -46,7 +46,16 @@ This repository pins **43 upstream repositories** as Git submodules. The list be
 | `modelcontextprotocol/typescript-sdk` | 7 | Licensing transition; source-only | `09a097deb995baa66467bf044d21b62c1f9a0eef` | `sources/modelcontextprotocol--typescript-sdk` |
 | `OpenHands/OpenHands` | 8 | MIT | `1c8c6af540273c37ba3d576f98e2f6e8802b894c` | `sources/OpenHands--OpenHands` |
 | `swe-bench/SWE-bench` | 0 | MIT | `02e7a74ffd0b707aab73d203fe87bdc7c76afc8e` | `sources/SWE-bench--SWE-bench` |
-| `langchain-ai/deepagents` | 25 | MIT | `585440d110443e3cb0a2d4757a9ada14776049f1` | `sources/langchain-ai--deepagents` |
+| `langchain-ai/deepagents` | 25 | MIT | `7c12a665f828902543de7ef9ee2bbc26dc5398f0` | `sources/langchain-ai--deepagents` |
+| [`microsoft/agent-framework`](https://github.com/microsoft/agent-framework) | 2 | MIT | `7e23e3f1c7e8ef2f19169da71cc72cba02974731` | `sources/microsoft--agent-framework` |
+| [`promptfoo/promptfoo`](https://github.com/promptfoo/promptfoo) | 7 (4 general; 3 Enterprise) | MIT | `afe98edf1f83fbc4fb270ecec7f2ba0a47b9c463` | `sources/promptfoo--promptfoo` |
+| [`pydantic/skills`](https://github.com/pydantic/skills) | 22 | MIT | `4de843281f5c2799548c39162b248141db03d39d` | `sources/pydantic--skills` |
+| [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) | 7 | Apache-2.0 (`LICENSE.APACHE`) | `884089d4aed79d3f789d5b1f13cd6fb27e50b79e` | `sources/strands-agents--harness-sdk` |
+| [`a2aproject/A2A`](https://github.com/a2aproject/A2A) | 0 (protocol reference) | Apache-2.0 | `bdd9c9edfaeb11c33714fee059bd73c65ddda4d9` | `sources/a2aproject--A2A` |
+| [`modelcontextprotocol/registry`](https://github.com/modelcontextprotocol/registry) | 0 (protocol reference) | Licensing transition; source-only | `1b35b2fa8b6628459199bb0482daec036ef25da5` | `sources/modelcontextprotocol--registry` |
+| [`open-telemetry/semantic-conventions-genai`](https://github.com/open-telemetry/semantic-conventions-genai) | 0 (semantic conventions) | Apache-2.0 | `56cac97c800e7b669d0328098cf036583083690d` | `sources/open-telemetry--semantic-conventions-genai` |
+| [`UKGovernmentBEIS/inspect_ai`](https://github.com/UKGovernmentBEIS/inspect_ai) | 0 (evaluation framework) | MIT | `f254f070f1ab4ce0e5c7edf873b5706495f3e373` | `sources/UKGovernmentBEIS--inspect_ai` |
+| [`ServiceNow/BrowserGym`](https://github.com/ServiceNow/BrowserGym) | 0 (browser-agent benchmarks) | Apache-2.0 | `2706238abbbb9793cd55193b3417aae207979128` | `sources/ServiceNow--BrowserGym` |
 
 ## Download every pinned source locally
 
@@ -84,6 +93,6 @@ A submodule is a pointer to the upstream repository at a specific commit; it doe
 
 ## Safety and scope
 
-These **43 pinned source repositories** include development workflows, coding guidance, design, accessibility, privacy, security engineering, QA, testing, and multi-agent methods. Treat imported instructions as third-party content: review before executing commands or scripts. This library does not execute code during import.
+These **52 pinned source repositories** include development workflows, coding guidance, design, accessibility, privacy, security engineering, QA, testing, and multi-agent methods. Treat imported instructions as third-party content: review before executing commands or scripts. This library does not execute code during import.
 
-Snapshot date: 2026-12-24.
+Snapshot date: 2026-12-25.

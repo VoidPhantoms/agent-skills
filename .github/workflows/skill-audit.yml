@@ -1,0 +1,33 @@
+name: Skill library quality audit
+
+on:
+  push:
+    paths:
+      - "skills/**"
+      - "SKILL_INDEX.md"
+      - "scripts/audit_skills.py"
+      - ".github/workflows/skill-audit.yml"
+  pull_request:
+    paths:
+      - "skills/**"
+      - "SKILL_INDEX.md"
+      - "scripts/audit_skills.py"
+      - ".github/workflows/skill-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Validate skill structure and provenance
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit direct skills
+        run: python scripts/audit_skills.py --strict-index

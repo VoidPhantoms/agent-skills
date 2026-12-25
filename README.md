@@ -16,9 +16,9 @@
 
   <p>
     <a href="SKILL_INDEX.md"><img src="https://img.shields.io/badge/364-DIRECT%20SKILLS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=bookstack&logoColor=286B9E" alt="364 direct skills"></a>
-    <a href="UPSTREAM_SOURCES.md"><img src="https://img.shields.io/badge/43-PINNED%20SOURCES-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="43 pinned upstream repositories"></a>
+    <a href="UPSTREAM_SOURCES.md"><img src="https://img.shields.io/badge/52-PINNED%20SOURCES-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="52 pinned upstream repositories"></a>
     <img src="https://img.shields.io/badge/12-PUBLISHER%20FAMILIES-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=opensourceinitiative&logoColor=286B9E" alt="12 publisher families">
-    <img src="https://img.shields.io/badge/24-SOURCE%20OWNERS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="24 GitHub source owners">
+    <img src="https://img.shields.io/badge/31-SOURCE%20OWNERS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="24 GitHub source owners">
     <img src="https://img.shields.io/badge/19-LICENSE%20TEXTS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=opensourceinitiative&logoColor=286B9E" alt="19 preserved license texts">
   </p>
 
@@ -28,6 +28,10 @@
     <a href="#explore-by-engineering-task">Explore by task</a>
     &nbsp; · &nbsp;
     <a href="#publisher-directory">Publishers</a>
+    &nbsp; · &nbsp;
+    <a href="OFFICIAL_SKILL_PACKS.md">Official skill packs</a>
+    &nbsp; · &nbsp;
+    <a href="CAPABILITY_AUDIT.md">Capability audit</a>
     &nbsp; · &nbsp;
     <a href="#install-and-download">Install</a>
     &nbsp; · &nbsp;
@@ -50,7 +54,7 @@ You do not need to read the entire repository to use it. Pick the route that mat
 | Find one exact skill | **[Complete skill index](SKILL_INDEX.md)** |
 | Find skills for a type of work | **[Collection index](COLLECTION_INDEX.md)** |
 | Install one skill into a compatible agent | **[Installation guide](INSTALLATION.md)** |
-| Download the original upstream projects too | **[43-source register](UPSTREAM_SOURCES.md)** |
+| Download the original upstream projects too | **[52-source register](UPSTREAM_SOURCES.md)** |
 | Find the full original documentation | **[Upstream document guide](UPSTREAM_DOCUMENT_GUIDE.md)** |
 | Check where a skill came from and its license | **[Source and license register](SOURCES.md)** |
 
@@ -62,17 +66,17 @@ You do not need to read the entire repository to use it. Pick the route that mat
 |:--|--:|---|
 | Direct skill folders | **364** | Individual skill packages under \`skills/\` |
 | Source records | **364 / 364** | Every direct skill has a companion \`SOURCE.md\` |
-| Pinned upstream repositories | **43** | Original Git repositories referenced under \`sources/\` |
+| Pinned upstream repositories | **52** | Original Git repositories referenced under \`sources/\` |
 | Publisher families | **12** | Organizations represented in the direct imports |
 | GitHub source owners | **24** | Distinct owners represented in the source map |
 | Preserved license texts | **19** | License texts retained in \`LICENSES/\` |
 
-<sub>Repository snapshot: 24 December 2026. The 364 direct skill folders and 43 upstream repositories are different measures. Do not add them together as if they were 407 individual skills.</sub>
+<sub>Repository snapshot: 25 December 2026. The 364 direct skill folders and 43 upstream repositories are different measures. Do not add them together as if they were 407 individual skills.</sub>
 
 ## How the library is organized
 
 <div align="center">
-  <img src="assets/voidphantoms-library-architecture.svg" alt="The library has three connected layers: discover 364 direct skills, verify their individual provenance records, and explore 43 pinned upstream repositories." width="100%">
+  <img src="assets/voidphantoms-library-architecture.svg" alt="The library has three connected layers: discover 364 direct skills, verify their individual provenance records, and explore 52 pinned upstream repositories." width="100%">
 </div>
 
 The repository keeps three things distinct:
@@ -130,7 +134,7 @@ The 364 direct imports are grouped into 12 publisher families. Counts below are 
 
 ### Other projects in the upstream network
 
-The 43 pinned repositories include additional engineering ecosystems and community projects such as:
+The 52 pinned repositories include additional engineering ecosystems and community projects such as:
 
 - **AI and model ecosystems:** [Hugging Face](https://github.com/huggingface), [Google ADK](https://github.com/google/adk-python), [OpenAI Agents SDK](https://github.com/openai/openai-agents-python), [LangChain DeepAgents](https://github.com/langchain-ai/deepagents).
 - **Browser and testing tooling:** [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp), [Browserbase Stagehand](https://github.com/browserbase/stagehand), [Browser Use](https://github.com/browser-use/browser-use), [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp).
@@ -177,7 +181,7 @@ npx skills@latest add VoidPhantoms/agent-skills --skill frontend-design
 
 ### Option B: Download the library and all pinned upstream projects
 
-A normal GitHub ZIP download does **not** initialize Git submodules. To retrieve the direct skills and the 43 pinned source trees:
+A normal GitHub ZIP download does **not** initialize Git submodules. To retrieve the direct skills and the 52 pinned source trees:
 
 \`\`\`bash
 git clone --recurse-submodules https://github.com/VoidPhantoms/agent-skills.git
@@ -266,13 +270,13 @@ See [SOURCES.md](SOURCES.md) for the direct-import license register and [UPSTREA
 ## Frequently asked questions
 
 <details>
-<summary><strong>Are the 364 skills and 43 repositories the same collection?</strong></summary>
+<summary><strong>Are the 364 skills and 52 repositories the same collection?</strong></summary>
 
 No. The 364 entries are direct skill folders under \`skills/\`. The 43 entries are pinned Git submodules under \`sources/\`. A submodule can contain many documents or skills, but it is counted as one upstream repository.
 </details>
 
 <details>
-<summary><strong>Does downloading the ZIP include all 43 source repositories?</strong></summary>
+<summary><strong>Does downloading the ZIP include all 52 source repositories?</strong></summary>
 
 No. GitHub's regular ZIP download does not expand submodules. Use \`git clone --recurse-submodules\` to retrieve the complete pinned source trees.
 </details>
@@ -304,7 +308,7 @@ The quality of a skill library depends on more than its size. It depends on whet
 **Browse:** [364 direct skills](SKILL_INDEX.md)  
 **Navigate:** [Collections by task](COLLECTION_INDEX.md)  
 **Trace:** [Sources and licenses](SOURCES.md)  
-**Retrieve:** [All 43 pinned source trees](UPSTREAM_SOURCES.md)
+**Retrieve:** [All 52 pinned source trees](UPSTREAM_SOURCES.md)
 
 <div align="center">
   <h3>VoidPhantoms / Agent Skills</h3>

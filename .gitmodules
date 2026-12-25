@@ -169,3 +169,39 @@
 [submodule "sources/langchain-ai--deepagents"]
 	path = sources/langchain-ai--deepagents
 	url = https://github.com/langchain-ai/deepagents.git
+
+[submodule "sources/microsoft--agent-framework"]
+	path = sources/microsoft--agent-framework
+	url = https://github.com/microsoft/agent-framework.git
+
+[submodule "sources/promptfoo--promptfoo"]
+	path = sources/promptfoo--promptfoo
+	url = https://github.com/promptfoo/promptfoo.git
+
+[submodule "sources/pydantic--skills"]
+	path = sources/pydantic--skills
+	url = https://github.com/pydantic/skills.git
+
+[submodule "sources/strands-agents--harness-sdk"]
+	path = sources/strands-agents--harness-sdk
+	url = https://github.com/strands-agents/harness-sdk.git
+
+[submodule "sources/a2aproject--A2A"]
+	path = sources/a2aproject--A2A
+	url = https://github.com/a2aproject/A2A.git
+
+[submodule "sources/modelcontextprotocol--registry"]
+	path = sources/modelcontextprotocol--registry
+	url = https://github.com/modelcontextprotocol/registry.git
+
+[submodule "sources/open-telemetry--semantic-conventions-genai"]
+	path = sources/open-telemetry--semantic-conventions-genai
+	url = https://github.com/open-telemetry/semantic-conventions-genai.git
+
+[submodule "sources/UKGovernmentBEIS--inspect_ai"]
+	path = sources/UKGovernmentBEIS--inspect_ai
+	url = https://github.com/UKGovernmentBEIS/inspect_ai.git
+
+[submodule "sources/ServiceNow--BrowserGym"]
+	path = sources/ServiceNow--BrowserGym
+	url = https://github.com/ServiceNow/BrowserGym.git

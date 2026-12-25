@@ -53,7 +53,7 @@ The root `skills/` directory contains **364 skill folders**. Every folder has a 
 
 ## Pinned source repositories
 
-The `sources/` directory contains **43 Git submodule pointers** to upstream repositories. Each pointer is pinned to a commit recorded in [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). Recursive cloning preserves the entire upstream tree, including documentation, tests, scripts, example projects, and companion reference files that are not all copied into the direct `skills/` folders.
+The `sources/` directory contains **52 Git submodule pointers** to upstream repositories. Each pointer is pinned to a commit recorded in [UPSTREAM_SOURCES.md](UPSTREAM_SOURCES.md). Recursive cloning preserves the entire upstream tree, including documentation, tests, scripts, example projects, and companion reference files that are not all copied into the direct `skills/` folders.
 
 ```bash
 git clone --recurse-submodules https://github.com/VoidPhantoms/agent-skills.git
