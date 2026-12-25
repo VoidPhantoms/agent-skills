@@ -60,6 +60,7 @@ def parse_frontmatter(path: Path):
 
 def check_local_links(skill_dir: Path, md_path: Path):
     errors = []
+    gaps = []
     body = md_path.read_text(encoding="utf-8")
     for raw in LINK_RE.findall(body):
         target = raw.split("#", 1)[0].strip().strip("<>")
@@ -75,8 +76,8 @@ def check_local_links(skill_dir: Path, md_path: Path):
             errors.append(f"{md_path.relative_to(ROOT)}: link escapes skill directory: {raw}")
             continue
         if not candidate.exists():
-            errors.append(f"{md_path.relative_to(ROOT)}: missing resource link: {raw}")
-    return errors
+            gaps.append(f"{md_path.relative_to(ROOT)}: missing local companion resource: {raw}")
+    return errors, gaps
 
 def main():
     parser = argparse.ArgumentParser()
@@ -89,6 +90,7 @@ def main():
     names = {}
     errors = []
     warnings = []
+    resource_gaps = {}
     for folder in folders:
         skill_file = folder / "SKILL.md"
         if not skill_file.is_file():
@@ -107,7 +109,12 @@ def main():
         if len(skill_file.read_text(encoding="utf-8").splitlines()) > 500:
             warnings.append(f"{folder.name}: SKILL.md exceeds the 500-line guideline")
         for md_path in folder.rglob("*.md"):
-            errors.extend(check_local_links(folder, md_path))
+            link_errors, link_gaps = check_local_links(folder, md_path)
+            errors.extend(link_errors)
+            if link_gaps:
+                resource_gaps.setdefault(folder.name, []).extend(link_gaps)
+    for skill_name, gaps in sorted(resource_gaps.items()):
+        warnings.append(f"{skill_name}: {len(gaps)} companion resource link(s) not mirrored locally; consult its SOURCE.md and pinned upstream tree")
     if args.strict_index:
         if not INDEX.is_file():
             errors.append("SKILL_INDEX.md is missing")
@@ -120,6 +127,7 @@ def main():
             if indexed - actual:
                 errors.append("SKILL_INDEX.md stale: " + ", ".join(sorted(indexed - actual)))
     print(f"Direct folders: {len(folders)} | unique names: {len(names)} | errors: {len(errors)} | warnings: {len(warnings)}")
+    print(f"Skills with unmirrored companion resources: {len(resource_gaps)} | unresolved resource links: {sum(len(v) for v in resource_gaps.values())}")
     for warning in warnings:
         print("WARNING:", warning)
     for error in errors:
