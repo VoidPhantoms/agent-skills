@@ -18,7 +18,7 @@
     <a href="SKILL_INDEX.md"><img src="https://img.shields.io/badge/364-DIRECT%20SKILLS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=bookstack&logoColor=286B9E" alt="364 direct skills"></a>
     <a href="UPSTREAM_SOURCES.md"><img src="https://img.shields.io/badge/52-PINNED%20SOURCES-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="52 pinned upstream repositories"></a>
     <img src="https://img.shields.io/badge/12-PUBLISHER%20FAMILIES-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=opensourceinitiative&logoColor=286B9E" alt="12 publisher families">
-    <img src="https://img.shields.io/badge/31-SOURCE%20OWNERS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="24 GitHub source owners">
+    <img src="https://img.shields.io/badge/31-SOURCE%20OWNERS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=github&logoColor=286B9E" alt="31 GitHub source owners">
     <img src="https://img.shields.io/badge/19-LICENSE%20TEXTS-EAF3FB?style=for-the-badge&labelColor=EAF3FB&color=EAF3FB&logo=opensourceinitiative&logoColor=286B9E" alt="19 preserved license texts">
   </p>
 
@@ -68,10 +68,10 @@ You do not need to read the entire repository to use it. Pick the route that mat
 | Source records | **364 / 364** | Every direct skill has a companion \`SOURCE.md\` |
 | Pinned upstream repositories | **52** | Original Git repositories referenced under \`sources/\` |
 | Publisher families | **12** | Organizations represented in the direct imports |
-| GitHub source owners | **24** | Distinct owners represented in the source map |
+| GitHub source owners | **31** | Distinct owners represented in the source map |
 | Preserved license texts | **19** | License texts retained in \`LICENSES/\` |
 
-<sub>Repository snapshot: 25 December 2026. The 364 direct skill folders and 43 upstream repositories are different measures. Do not add them together as if they were 407 individual skills.</sub>
+<sub>Repository snapshot: 25 December 2026. The 364 direct skill folders and 52 upstream repositories are different measures. Do not add them together as if they were 407 individual skills.</sub>
 
 ## How the library is organized
 
@@ -255,7 +255,7 @@ See [SOURCES.md](SOURCES.md) for the direct-import license register and [UPSTREA
 | Path | Why it exists |
 |---|---|
 | [\`skills/\`](skills/) | 364 directly indexed skill packages |
-| [\`sources/\`](UPSTREAM_SOURCES.md) | 43 pinned upstream source repositories |
+| [\`sources/\`](UPSTREAM_SOURCES.md) | 52 pinned upstream source repositories |
 | [\`documents/\`](documents/) | Selected supporting documents and snapshots |
 | [\`LICENSES/\`](LICENSES/) | Preserved upstream license texts |
 | [\`SKILL_INDEX.md\`](SKILL_INDEX.md) | All direct skill folders |
@@ -272,7 +272,7 @@ See [SOURCES.md](SOURCES.md) for the direct-import license register and [UPSTREA
 <details>
 <summary><strong>Are the 364 skills and 52 repositories the same collection?</strong></summary>
 
-No. The 364 entries are direct skill folders under \`skills/\`. The 43 entries are pinned Git submodules under \`sources/\`. A submodule can contain many documents or skills, but it is counted as one upstream repository.
+No. The 364 entries are direct skill folders under \`skills/\`. The 52 entries are pinned Git submodules under \`sources/\`. A submodule can contain many documents or skills, but it is counted as one upstream repository.
 </details>
 
 <details>
