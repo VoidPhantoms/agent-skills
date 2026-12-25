@@ -71,7 +71,7 @@ You do not need to read the entire repository to use it. Pick the route that mat
 | GitHub source owners | **31** | Distinct owners represented in the source map |
 | Preserved license texts | **19** | License texts retained in \`LICENSES/\` |
 
-<sub>Repository snapshot: 25 December 2026. The 364 direct skill folders and 52 upstream repositories are different measures. Do not add them together as if they were 407 individual skills.</sub>
+<sub>Repository snapshot: 25 December 2026. The 364 direct skill folders and 52 upstream repositories are different measures. These are different measures; upstream repositories are not additional direct skill folders.</sub>
 
 ## How the library is organized
 
