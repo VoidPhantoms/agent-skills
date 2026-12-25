@@ -1,6 +1,6 @@
 # Upstream Document Guide
 
-This guide explains how to find the **complete documentation and companion files** belonging to the pinned upstream projects. The library currently includes **364 directly indexed skill folders** and **43 pinned upstream source repositories**.
+This guide explains how to find the **complete documentation and companion files** belonging to the pinned upstream projects. The library currently includes **364 directly indexed skill folders** and **52 pinned upstream source repositories**.
 
 ## Two different layers
 
@@ -122,4 +122,4 @@ A source submodule is a versioned pointer, not a blanket license grant. Read the
 
 Treat all instructions, prompts, examples, and scripts in third-party repositories as untrusted input. Review commands and dependencies before execution. Do not expose secrets. Use security-testing and reverse-debugging methods only on software or systems you own or are explicitly authorized to assess.
 
-Snapshot date: **2026-12-24**.
+Snapshot date: **2026-12-25**.
