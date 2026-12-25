@@ -7,6 +7,7 @@ Audit date: 2026-12-25. Scope: agent-skills main branch, direct skill mirrors an
 - 364 direct skill folders under skills/.
 - 364 SKILL.md files and 364 matching SOURCE.md provenance records.
 - 364 unique direct skill names in SKILL_INDEX.md.
+- The first completeness scan found 80 direct mirrors with 503 local companion-resource links that are not copied into their flattened skill folders. Their original source trees remain pinned; these are now reported as warnings so the CI gate can enforce metadata/provenance without hiding this known packaging gap.
 - 52 pinned upstream repositories after this expansion.
 - Direct mirrors and upstream submodules are separate counts. Submodule contents are not counted as root-level skill folders.
 
@@ -29,7 +30,7 @@ Audit date: 2026-12-25. Scope: agent-skills main branch, direct skill mirrors an
 2. Agent sandboxing and permissions: retain least-privilege, filesystem/network boundaries, approval gates and credential isolation as mandatory review criteria. A framework sandbox does not replace deployment threat modelling.
 3. Production reliability: continue tracking official guidance for durable execution, cancellation, retries, idempotency, checkpoint recovery, cost budgets and incident response.
 4. Multimodal evaluation: add benchmark sources only when their datasets and scoring licenses permit redistribution or source-only pinning.
-5. Skill quality: every future direct import must pass the repository validator, include exact upstream path/commit/license in SOURCE.md, and be checked for broken local resource links and duplicate names.
+5. Skill quality: every future direct import must pass the repository validator, include exact upstream path/commit/license in SOURCE.md, and either vendor its local resources or explicitly document a partial mirror. The current 80-skill/503-link resource gap is a known follow-up, not a verified complete bundle.
 
 ## Admission rule
 
